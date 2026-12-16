@@ -304,7 +304,7 @@ dialog.lb::backdrop{background:rgba(6,10,26,.94);backdrop-filter:blur(6px)}
 
 /* Tours */
 .tours{background:var(--paper);border-bottom:1px solid var(--line)}
-.tour-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tour-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.tour-grid>.tour{grid-column:span 2}.tour-grid>.tour:nth-child(-n+2){grid-column:span 3}
 .tour{background:var(--salt);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:12px;grid-template-rows:auto auto auto auto 1fr auto;overflow:hidden;align-content:start;transition:transform .3s var(--ease), border-color .25s, box-shadow .3s var(--ease)}
 .tour:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 18px 40px rgba(15,28,72,.1)}
 .tour .when{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-lo)}
@@ -326,8 +326,8 @@ dialog.lb::backdrop{background:rgba(6,10,26,.94);backdrop-filter:blur(6px)}
 .inc li.n{color:var(--muted)}
 .inc li.n::before{content:"✕";color:#b4553f}
 .tour-note{margin-top:20px;font-size:.92rem;color:var(--muted)}
-@media (max-width:1000px){.tour-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.tour-grid{grid-template-columns:1fr}}
+@media (max-width:1000px){.tour-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tour-grid>.tour,.tour-grid>.tour:nth-child(-n+2){grid-column:auto}.tour-grid>.tour:last-child{grid-column:1/-1}}
+@media (max-width:560px){.tour-grid{grid-template-columns:1fr}.tour-grid>.tour:last-child{grid-column:auto}}
 
 /* Ubicación */
 .loc-media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end}
@@ -847,23 +847,31 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       </div>
       <div class="tour-grid">
         <article class="tour rv">
-          <figure class="tour-ph"><img src="/tours/img/fullday.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Tres viajeros saltando sobre la sal del Salar de Uyuni" data-es-alt="Tres viajeros saltando sobre la sal del Salar de Uyuni" data-en-alt="Three travellers jumping on the salt of the Uyuni Salt Flats"></figure>
+          <figure class="tour-ph"><img src="/tours/img/4x4-salar.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Vehículo 4x4 sobre el Salar de Uyuni con cielo azul" data-es-alt="Vehículo 4x4 sobre el Salar de Uyuni con cielo azul" data-en-alt="4x4 vehicle on the Uyuni Salt Flats under a blue sky"></figure>
           <p class="when" data-es="Salida 10:30" data-en="Departs 10:30">Salida 10:30</p>
           <h3 data-es="Full Day" data-en="Full Day">Full Day</h3>
-          <ul><li><span data-es="Sin isla" data-en="Without island">Sin isla</span><b>350 Bs</b></li><li><span data-es="Con Isla Incahuasi" data-en="With Incahuasi Island">Con Isla Incahuasi</span><b>400 Bs</b></li><li><span data-es="Con guía en inglés" data-en="With English guide">Con guía en inglés</span><b>650 Bs</b></li></ul>
+          <ul><li><span data-es="Con monumentos, sin isla" data-en="Landmarks, no island">Con monumentos, sin isla</span><b>420 Bs</b></li><li><span data-es="Con Isla Incahuasi" data-en="With Incahuasi Island">Con Isla Incahuasi</span><b>520 Bs</b></li><li><span data-es="Guía en inglés" data-en="English guide">Guía en inglés</span><b>+100 Bs</b></li></ul>
           <details class="inc"><summary data-es="Qué incluye" data-en="What's included">Qué incluye</summary><p class="route" data-es="Cementerio de Trenes, Colchani, Monumento al Dakar, Museo de Sal, Isla Incahuasi (opcional) y atardecer en el Salar." data-en="Train Cemetery, Colchani, Dakar Monument, Salt Museum, Incahuasi Island (optional) and sunset on the Salt Flats.">Cementerio de Trenes, Colchani, Monumento al Dakar, Museo de Sal, Isla Incahuasi (opcional) y atardecer en el Salar.</p><ul><li class="y" data-es="Transporte en 4x4" data-en="4x4 transport">Transporte en 4x4</li><li class="y" data-es="Chofer que habla español" data-en="Spanish-speaking driver">Chofer que habla español</li><li class="y" data-es="Almuerzo" data-en="Lunch">Almuerzo</li><li class="y" data-es="Botas de goma en época de lluvia" data-en="Rubber boots in the rainy season">Botas de goma en época de lluvia</li></ul><p class="inc-no" data-es="No incluye" data-en="Not included">No incluye</p><ul><li class="n" data-es="Entrada a la Isla Incahuasi (30 Bs)" data-en="Incahuasi Island entry (30 Bs)">Entrada a la Isla Incahuasi (30 Bs)</li><li class="n" data-es="Agua y bebidas" data-en="Water and drinks">Agua y bebidas</li></ul></details>
           <a class="link-wa wa" data-msg="t_full" href="https://wa.me/59157297275" target="_blank" rel="noopener" data-es="Reservar este tour →" data-en="Book this tour →">Reservar este tour →</a>
+        </article>
+        <article class="tour rv">
+          <figure class="tour-ph"><img src="/tours/img/hexagonos-sol.webp" width="1170" height="767" loading="lazy" decoding="async" alt="Hexágonos de sal al atardecer en el Salar de Uyuni" data-es-alt="Hexágonos de sal al atardecer en el Salar de Uyuni" data-en-alt="Salt hexagons at sunset on the Uyuni Salt Flats"></figure>
+          <p class="when" data-es="2 días · salida 10:30 · nuevo" data-en="2 days · departs 10:30 · new">2 días · salida 10:30 · nuevo</p>
+          <h3 data-es="Salar y Tomave" data-en="Salt Flats and Tomave">Salar y Tomave</h3>
+          <ul><li><span data-es="En español" data-en="Spanish-speaking driver">En español</span><b>1.200 Bs</b></li><li><span data-es="Con guía en inglés" data-en="With English guide">Con guía en inglés</span><b>1.500 Bs</b></li></ul>
+          <details class="inc"><summary data-es="Qué incluye" data-en="What's included">Qué incluye</summary><p class="route" data-es="Salar de Uyuni y la región de Tomave, con una noche de alojamiento. Te enviamos el itinerario detallado por WhatsApp." data-en="Uyuni Salt Flats and the Tomave region, with one night's lodging. We send you the detailed itinerary on WhatsApp.">Salar de Uyuni y la región de Tomave, con una noche de alojamiento. Te enviamos el itinerario detallado por WhatsApp.</p><ul><li class="y" data-es="Transporte en 4x4" data-en="4x4 transport">Transporte en 4x4</li><li class="y" data-es="1 noche de alojamiento" data-en="1 night's lodging">1 noche de alojamiento</li></ul></details>
+          <a class="link-wa wa" data-msg="t_2d" href="https://wa.me/59157297275" target="_blank" rel="noopener" data-es="Reservar este tour →" data-en="Book this tour →">Reservar este tour →</a>
         </article>
         <article class="tour rv">
           <figure class="tour-ph"><img src="/tours/img/tres-dias.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Laguna de color turquesa con un volcán nevado al fondo" data-es-alt="Laguna de color turquesa con un volcán nevado al fondo" data-en-alt="Turquoise lagoon with a snow-capped volcano behind"></figure>
           <p class="when" data-es="3 días · salida 10:30" data-en="3 days · departs 10:30">3 días · salida 10:30</p>
           <h3 data-es="Salar y lagunas" data-en="Salt Flats and lagoons">Salar y lagunas</h3>
-          <ul><li><span data-es="Con chofer en español" data-en="Spanish-speaking driver">Con chofer en español</span><b>2.000 Bs</b></li><li><span data-es="Con guía en inglés" data-en="With English guide">Con guía en inglés</span><b>2.400 Bs</b></li></ul>
+          <ul><li><span data-es="Con chofer en español" data-en="Spanish-speaking driver">Con chofer en español</span><b>2.000 Bs</b></li><li><span data-es="Con guía en inglés" data-en="With English guide">Con guía en inglés</span><b>2.500 Bs</b></li></ul>
           <details class="inc"><summary data-es="Qué incluye" data-en="What's included">Qué incluye</summary><p class="route" data-es="Día 1: Salar e Isla Incahuasi. Día 2: lagunas altiplánicas, Árbol de Piedra y Laguna Colorada. Día 3: géiseres, aguas termales, Laguna Verde y regreso a Uyuni." data-en="Day 1: Salt Flats and Incahuasi Island. Day 2: high-altitude lagoons, Stone Tree and Laguna Colorada. Day 3: geysers, hot springs, Laguna Verde and return to Uyuni.">Día 1: Salar e Isla Incahuasi. Día 2: lagunas altiplánicas, Árbol de Piedra y Laguna Colorada. Día 3: géiseres, aguas termales, Laguna Verde y regreso a Uyuni.</p><ul><li class="y" data-es="Transporte en 4x4 (hasta 6 personas)" data-en="4x4 transport (up to 6 people)">Transporte en 4x4 (hasta 6 personas)</li><li class="y" data-es="Chofer que habla español" data-en="Spanish-speaking driver">Chofer que habla español</li><li class="y" data-es="Desayuno, almuerzo y cena" data-en="Breakfast, lunch and dinner">Desayuno, almuerzo y cena</li><li class="y" data-es="2 noches en alojamiento básico" data-en="2 nights in basic lodging">2 noches en alojamiento básico</li></ul><p class="inc-no" data-es="No incluye" data-en="Not included">No incluye</p><ul><li class="n" data-es="Entradas a parques (unos 210 Bs)" data-en="Park entries (about 210 Bs)">Entradas a parques (unos 210 Bs)</li><li class="n" data-es="Saco de dormir y baños en ruta" data-en="Sleeping bag and roadside toilets">Saco de dormir y baños en ruta</li></ul></details>
           <a class="link-wa wa" data-msg="t_3d" href="https://wa.me/59157297275" target="_blank" rel="noopener" data-es="Reservar este tour →" data-en="Book this tour →">Reservar este tour →</a>
         </article>
         <article class="tour rv">
-          <figure class="tour-ph"><img src="/tours/img/atardecer.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Camioneta 4x4 sobre el Salar inundado al atardecer" data-es-alt="Camioneta 4x4 sobre el Salar inundado al atardecer" data-en-alt="4x4 on the flooded Salt Flats at sunset"></figure>
+          <figure class="tour-ph"><img src="/tours/img/espejo-rosa.webp" width="1170" height="776" loading="lazy" decoding="async" alt="Cielo rosado del atardecer reflejado en el agua del Salar" data-es-alt="Cielo rosado del atardecer reflejado en el agua del Salar" data-en-alt="Pink sunset sky reflected on the water of the Salt Flats"></figure>
           <p class="when" data-es="16:30 – 20:00" data-en="16:30 – 20:00">16:30 – 20:00</p>
           <h3 data-es="Atardecer con estrellas" data-en="Sunset and stars">Atardecer con estrellas</h3>
           <ul><li><span data-es="Por persona" data-en="Per person">Por persona</span><b>450 Bs</b></li></ul>
@@ -898,6 +906,11 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <div class="wrap"><h3 class="mq-title" data-es="Fotos de perspectiva, de luces y de las lagunas" data-en="Perspective, light-painting and lagoon photos">Fotos de perspectiva, de luces y de las lagunas</h3></div>
       <div class="mq-view">
         <div class="mq-track">
+          <img src="/tours/img/espejo-azul.webp" width="1170" height="754" loading="lazy" decoding="async" alt="Efecto espejo con montañas reflejadas en el Salar" data-es-alt="Efecto espejo con montañas reflejadas en el Salar" data-en-alt="Mirror effect with mountains reflected on the Salt Flats">
+          <img src="/tours/img/via-lactea.webp" width="1170" height="791" loading="lazy" decoding="async" alt="Vía Láctea sobre el horizonte del Salar" data-es-alt="Vía Láctea sobre el horizonte del Salar" data-en-alt="Milky Way over the Salt Flats horizon">
+          <img src="/tours/img/pareja-atardecer.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Pareja mirando el atardecer en el Salar" data-es-alt="Pareja mirando el atardecer en el Salar" data-en-alt="Couple watching the sunset on the Salt Flats">
+          <img src="/tours/img/luz-corazon2.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Pareja dentro de un corazón de luz reflejado en el Salar" data-es-alt="Pareja dentro de un corazón de luz reflejado en el Salar" data-en-alt="Couple inside a heart of light reflected on the Salt Flats">
+          <img src="/tours/img/silueta-sol.webp" width="1170" height="823" loading="lazy" decoding="async" alt="Silueta de viajero reflejada bajo el sol" data-es-alt="Silueta de viajero reflejada bajo el sol" data-en-alt="Traveller silhouette reflected under the sun">
           <img src="/tours/img/persp-dinos.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Viajeros posando entre dos dinosaurios de juguete en el Salar" data-es-alt="Viajeros posando entre dos dinosaurios de juguete en el Salar" data-en-alt="Travellers posing between two toy dinosaurs on the Salt Flats">
           <img src="/tours/img/luz-corazon.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Pareja dentro de un corazón dibujado con luz, de noche en el Salar" data-es-alt="Pareja dentro de un corazón dibujado con luz, de noche en el Salar" data-en-alt="Couple inside a heart drawn with light, at night on the Salt Flats">
           <img src="/tours/img/persp-saltos.webp" width="1000" height="562" loading="lazy" decoding="async" alt="Grupo saltando sobre la sal blanca" data-es-alt="Grupo saltando sobre la sal blanca" data-en-alt="Group jumping on the white salt">
@@ -907,6 +920,11 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
           <img src="/tours/img/luz-azul.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Dibujo de luz azul reflejado en el agua del Salar" data-es-alt="Dibujo de luz azul reflejado en el agua del Salar" data-en-alt="Blue light painting reflected on the water of the Salt Flats">
           <img src="/tours/img/persp-godzilla.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Viajera frente a un dinosaurio de juguete en foto de perspectiva" data-es-alt="Viajera frente a un dinosaurio de juguete en foto de perspectiva" data-en-alt="Traveller facing a toy dinosaur in a perspective photo">
           <img src="/tours/img/g-incahuasi.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Cactus de la Isla Incahuasi con el Salar al fondo" data-es-alt="Cactus de la Isla Incahuasi con el Salar al fondo" data-en-alt="Cacti on Incahuasi Island with the Salt Flats behind">
+          <img src="/tours/img/espejo-azul.webp" width="1170" height="754" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img src="/tours/img/via-lactea.webp" width="1170" height="791" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img src="/tours/img/pareja-atardecer.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img src="/tours/img/luz-corazon2.webp" width="900" height="1200" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img src="/tours/img/silueta-sol.webp" width="1170" height="823" loading="lazy" decoding="async" alt="" aria-hidden="true">
           <img src="/tours/img/persp-dinos.webp" width="1000" height="750" loading="lazy" decoding="async" alt="" aria-hidden="true">
           <img src="/tours/img/luz-corazon.webp" width="800" height="1067" loading="lazy" decoding="async" alt="" aria-hidden="true">
           <img src="/tours/img/persp-saltos.webp" width="1000" height="562" loading="lazy" decoding="async" alt="" aria-hidden="true">
@@ -1057,6 +1075,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
          loc:"Hola, voy a llegar a Posada Rossy. ¿Me pueden enviar la ubicación exacta?",
          tour:"Hola, me hospedaré en Posada Rossy y quisiera información sobre tours al Salar.",
          t_full:"Hola, quiero reservar el tour Full Day al Salar. Somos __ personas y la fecha es:",
+         t_2d:"Hola, quiero reservar el tour de 2 días (Salar y Tomave). Somos __ personas y la fecha es:",
          t_3d:"Hola, quiero reservar el tour de 3 días (Salar y lagunas). Somos __ personas y la fecha es:",
          t_sunset:"Hola, quiero reservar el tour de atardecer con estrellas. Somos __ personas y la fecha es:",
          t_sunrise:"Hola, quiero reservar el tour de estrellas y amanecer. Somos __ personas y la fecha es:" },
@@ -1067,6 +1086,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
          loc:"Hi, I'm on my way to Posada Rossy. Could you send me the exact location?",
          tour:"Hi, I'm staying at Posada Rossy and would like information about Salt Flats tours.",
          t_full:"Hi, I'd like to book the Full Day Salt Flats tour. We are __ people and the date is:",
+         t_2d:"Hi, I'd like to book the 2-day tour (Salt Flats and Tomave). We are __ people and the date is:",
          t_3d:"Hi, I'd like to book the 3-day tour (Salt Flats and lagoons). We are __ people and the date is:",
          t_sunset:"Hi, I'd like to book the sunset and stars tour. We are __ people and the date is:",
          t_sunrise:"Hi, I'd like to book the stars and sunrise tour. We are __ people and the date is:" }
