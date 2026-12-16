@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tours al Salar de Uyuni desde 350 Bs (US$ 35) · Posada Rossy</title>
-<meta name="description" content="Tour Full Day al Salar de Uyuni desde 350 Bs (US$ 35) por persona, con recojo en tu alojamiento. También 3 días a Laguna Colorada, atardecer y estrellas. Reserva por WhatsApp y paga al iniciar el tour.">
+<title>Tours al Salar de Uyuni desde 420 Bs (US$ 42) · Posada Rossy</title>
+<meta name="description" content="Tour Full Day al Salar de Uyuni desde 420 Bs (US$ 42) por persona, con recojo en tu alojamiento. También 2 días con Tomave, 3 días a Laguna Colorada, atardecer y estrellas. Reserva por WhatsApp y paga el día del tour, sin adelanto.">
 <link rel="canonical" href="https://www.rossyuyuni.com/tours/">
 <link rel="icon" href="/fotos/logo-96.jpg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Posada Rossy">
-<meta property="og:title" content="Tours al Salar de Uyuni desde 350 Bs (US$ 35) · Posada Rossy">
-<meta property="og:description" content="Full Day desde 350 Bs, 3 días a las lagunas, atardecer y estrellas. Reserva por WhatsApp y paga el día del tour: sin adelanto en los tours de un día.">
+<meta property="og:title" content="Tours al Salar de Uyuni desde 420 Bs (US$ 42) · Posada Rossy">
+<meta property="og:description" content="Full Day desde 420 Bs, 2 y 3 días, atardecer y estrellas. Reserva por WhatsApp y paga el día del tour, sin adelanto.">
 <meta property="og:locale" content="es_BO">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:image:alt" content="Efecto espejo en el Salar de Uyuni frente al volcán Tunupa">
@@ -313,6 +313,23 @@ footer b{color:var(--on-sky);font-family:var(--display);font-size:24px;text-tran
 footer a{color:var(--on-sky)}
 
 .fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+
+/* v3: tarjeta destacada, insignias, paradas del Full Day */
+.tour.feat{grid-column:1/-1}
+@media (min-width:880px){.tour.feat{flex-direction:row}.tour.feat .art{height:auto;min-height:380px;flex:1.15}.tour.feat .body{flex:1}}
+.badge{position:absolute;top:12px;right:12px;z-index:3;background:var(--gold);color:#13213D;font:700 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.badge.new{background:var(--flamingo);color:#fff}
+.price i{font-style:normal;font-size:13px;color:var(--muted);margin-top:4px}
+.price.hot{background:var(--laguna-soft);outline:2px solid var(--laguna)}
+.stops{list-style:none;margin:0;padding:0 0 10px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;counter-reset:st}
+.stops li{counter-increment:st;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;position:relative}
+.stops li::before{content:counter(st,decimal-leading-zero);position:absolute;top:10px;left:10px;z-index:2;font:800 22px var(--display);color:#fff;background:rgba(19,33,61,.72);border-radius:10px;padding:4px 10px;backdrop-filter:blur(4px)}
+.stops img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.stops li:hover img{transform:scale(1.05)}
+.stops li > div{padding:14px 16px 18px;display:flex;flex-direction:column;gap:4px}
+.stops b{font:800 22px var(--display);text-transform:uppercase}
+.stops p{color:var(--muted);font-size:15px;line-height:1.45}
+@media (min-width:1100px){.stops{grid-auto-columns:calc((100% - 42px)/4)}}
 </style>
 <!-- Google Analytics con consentimiento (mismo de la portada): no guarda cookies hasta que el visitante acepta -->
 <script>
@@ -436,7 +453,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
     <div class="inner">
       <div class="hero-top"><span class="live"><i aria-hidden="true"></i><span lang="es">Salidas todos los días · 10:30</span><span lang="en">Departures every day · 10:30</span></span><span class="coords">20°08′S · 67°29′W · 3.656 m</span></div>
       <h1><span lang="es">Tours al Salar de Uyuni</span><span lang="en">Uyuni Salt Flat Tours</span></h1>
-      <p class="sub"><span lang="es">Full Day desde 350 Bs (US$ 35) por persona. Reservas por WhatsApp y pagas el día del tour, sin adelanto en los tours de un día. Te recogemos en tu alojamiento.</span><span lang="en">Full Day from Bs 350 (US$ 35) per person. Book on WhatsApp and pay on the day, no deposit for one-day tours. We pick you up at your hotel.</span></p>
+      <p class="sub"><span lang="es">Full Day desde 420 Bs (US$ 42) por persona. Reservas por WhatsApp y pagas el día del tour, sin adelanto. Te recogemos en tu alojamiento.</span><span lang="en">Full Day from Bs 420 (US$ 42) per person. Book on WhatsApp and pay on the day, no deposit. We pick you up at your hotel.</span></p>
       <div class="ctas">
         <a class="btn btn-pri" href="#reservar"><span lang="es">Arma tu reserva</span><span lang="en">Plan your booking</span></a>
         <a class="btn btn-ghost" href="#tours"><span lang="es">Ver tours y precios</span><span lang="en">See tours and prices</span></a>
@@ -449,7 +466,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
 
 <div class="facts">
   <div class="wrap">
-    <div class="fact"><b>350 Bs</b><span lang="es">Full Day desde US$ 35 por persona</span><span lang="en">Full Day from US$ 35 per person</span></div>
+    <div class="fact"><b>420 Bs</b><span lang="es">Full Day desde US$ 42 por persona</span><span lang="en">Full Day from US$ 42 per person</span></div>
     <div class="fact"><b>10:30</b><span lang="es">Salida diaria de los tours de día</span><span lang="en">Daily departure for day tours</span></div>
     <div class="fact"><b><span lang="es">Recojo</span><span lang="en">Pickup</span></b><span lang="es">En tu alojamiento en Uyuni</span><span lang="en">At your hotel in Uyuni</span></div>
     <div class="fact"><b>ES · EN</b><span lang="es">Guía en inglés disponible</span><span lang="en">English-speaking guide available</span></div>
@@ -460,13 +477,14 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow"><span lang="es">Nuestros tours</span><span lang="en">Our tours</span></span>
-      <h2><span lang="es">Cuatro formas de vivir el salar</span><span lang="en">Four ways to see the salt flat</span></h2>
+      <h2><span lang="es">Cinco formas de vivir el salar</span><span lang="en">Five ways to see the salt flat</span></h2>
       <p class="lead"><span lang="es">De día, al atardecer o bajo las estrellas, en grupo compartido o en privado. Precios por persona; las entradas a parques se pagan aparte, en efectivo.</span><span lang="en">By day, at sunset or under the stars, shared or private. Prices are per person; park entrance fees are paid separately, in cash.</span></p>
     </div>
     <div class="tours">
 
-      <article class="tour">
-        <div class="art" data-slides="img/persp-dinos.webp,img/g-incahuasi.webp,img/persp-botellas.webp">
+      <article class="tour feat">
+        <div class="art" data-slides="img/4x4-salar.webp,img/r-banderas.webp,img/persp-dinos.webp,img/r-dakar.webp,img/espejo-azul.webp">
+          <span class="badge"><span lang="es">El más pedido</span><span lang="en">Most booked</span></span>
           <img width="1200" height="675" src="img/fullday.webp" alt="Tres viajeros saltando sobre la sal en el tour Full Day al Salar de Uyuni" data-alt-en="Three travellers jumping on the salt during the Uyuni Salt Flat Full Day tour" decoding="async" loading="lazy">
           <span class="when"><span lang="es">10:30 · Día completo</span><span lang="en">10:30 · Full day</span></span>
         </div>
@@ -482,16 +500,37 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
             <li><span lang="es">Isla Incahuasi y sus cactus (opcional)</span><span lang="en">Incahuasi Island cacti (optional)</span><em>3.656 m</em></li>
           </ul>
           <div class="prices">
-            <div class="price"><small lang="es">Sin isla</small><small lang="en">Without island</small><b>350 Bs</b><span>US$ 35</span></div>
-            <div class="price"><small lang="es">Con Isla Incahuasi</small><small lang="en">With Incahuasi</small><b>400 Bs</b><span>US$ 40</span></div>
-            <div class="price"><small lang="es">Con guía en inglés</small><small lang="en">English guide</small><b>650 Bs</b><span>US$ 65</span></div>
+            <div class="price"><small lang="es">Con monumentos, sin isla</small><small lang="en">Landmarks, no island</small><b>420 Bs</b><span>US$ 42</span><i><span lang="es">Guía en inglés: 520 Bs</span><span lang="en">English guide: Bs 520</span></i></div>
+            <div class="price hot"><small lang="es">Con Isla Incahuasi</small><small lang="en">With Incahuasi Island</small><b>520 Bs</b><span>US$ 52</span><i><span lang="es">Guía en inglés: 620 Bs</span><span lang="en">English guide: Bs 620</span></i></div>
           </div>
           <div class="acts"><button class="btn btn-pri pick" type="button" data-tour="fullday"><span lang="es">Reservar este tour</span><span lang="en">Book this tour</span></button></div>
         </div>
       </article>
 
       <article class="tour">
-        <div class="art" data-slides="img/g-colorada.webp,img/g-zorro.webp,img/g-canon.webp">
+        <div class="art" data-slides="img/espejo-azul.webp,img/r-incahuasi.webp">
+          <img width="1170" height="767" src="img/hexagonos-sol.webp" alt="Hexágonos de sal al atardecer en el Salar de Uyuni, tour de 2 días con Tomave" data-alt-en="Salt hexagons at sunset on the Uyuni Salt Flat, 2-day tour with Tomave" decoding="async" loading="lazy">
+          <span class="when"><span lang="es">10:30 · 2 días / 1 noche</span><span lang="en">10:30 · 2 days / 1 night</span></span>
+          <span class="badge new"><span lang="es">Nuevo</span><span lang="en">New</span></span>
+        </div>
+        <div class="body">
+          <span class="dur"><span lang="es">2 días</span><span lang="en">2 days</span></span>
+          <h3><span lang="es">2 días: Salar y Tomave</span><span lang="en">2 days: Salt Flat &amp; Tomave</span></h3>
+          <ul class="route">
+            <li><span lang="es">Salar de Uyuni y sus paradas clásicas</span><span lang="en">Uyuni Salt Flat and its classic stops</span><em>3.656 m</em></li>
+            <li><span lang="es">Región de Tomave, con una noche de alojamiento</span><span lang="en">Tomave region, with one night's lodging</span></li>
+            <li><span lang="es">Itinerario detallado por WhatsApp al reservar</span><span lang="en">Detailed itinerary on WhatsApp when you book</span></li>
+          </ul>
+          <div class="prices">
+            <div class="price"><small lang="es">En español</small><small lang="en">Spanish-speaking driver</small><b>1.200 Bs</b><span>US$ 120</span></div>
+            <div class="price"><small lang="es">Con guía en inglés</small><small lang="en">English guide</small><b>1.500 Bs</b><span>US$ 150</span></div>
+          </div>
+          <div class="acts"><button class="btn btn-pri pick" type="button" data-tour="dos"><span lang="es">Reservar este tour</span><span lang="en">Book this tour</span></button></div>
+        </div>
+      </article>
+
+      <article class="tour">
+        <div class="art" data-slides="img/r-colorada.webp,img/r-arbol.webp,img/g-zorro.webp,img/g-canon.webp">
           <img width="1200" height="675" src="img/tres-dias.webp" alt="Laguna Verde y volcán Licancabur, tercer día del tour de 3 días desde Uyuni" data-alt-en="Laguna Verde and Licancabur volcano on day three of the 3-day tour from Uyuni" decoding="async" loading="lazy">
           <span class="when"><span lang="es">10:30 · 3 días / 2 noches</span><span lang="en">10:30 · 3 days / 2 nights</span></span>
         </div>
@@ -507,15 +546,15 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
           </ul>
           <div class="prices">
             <div class="price"><small lang="es">Chofer en español</small><small lang="en">Spanish-speaking driver</small><b>2.000 Bs</b><span>US$ 200</span></div>
-            <div class="price"><small lang="es">Guía en inglés</small><small lang="en">English guide</small><b>2.400 Bs</b><span>US$ 240</span></div>
+            <div class="price"><small lang="es">Guía en inglés</small><small lang="en">English guide</small><b>2.500 Bs</b><span>US$ 250</span></div>
           </div>
           <div class="acts"><button class="btn btn-pri pick" type="button" data-tour="tres"><span lang="es">Reservar este tour</span><span lang="en">Book this tour</span></button></div>
         </div>
       </article>
 
       <article class="tour">
-        <div class="art">
-          <img width="1200" height="800" src="img/atardecer.webp" alt="Vehículo 4x4 sobre el salar inundado durante el tour de atardecer en Uyuni" data-alt-en="4x4 vehicle on the flooded salt flat during the Uyuni sunset tour" decoding="async" loading="lazy">
+        <div class="art" data-slides="img/pareja-atardecer.webp,img/atardecer.webp,img/silueta-sol.webp">
+          <img width="1170" height="776" src="img/espejo-rosa.webp" alt="Cielo rosado del atardecer reflejado en el agua del Salar de Uyuni" data-alt-en="Pink sunset sky mirrored on the water of the Uyuni Salt Flat" decoding="async" loading="lazy">
           <span class="when">16:30 – 20:00</span>
         </div>
         <div class="body">
@@ -534,7 +573,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       </article>
 
       <article class="tour">
-        <div class="art" data-slides="img/g-noche.webp,img/luz-grupo.webp" data-pos="center 78%">
+        <div class="art" data-slides="img/via-lactea.webp,img/g-noche.webp,img/luz-grupo.webp" data-pos="center 78%">
           <img width="900" height="1200" src="img/estrellas.webp" alt="Viajero con círculos de luz de colores en el tour nocturno de estrellas del Salar de Uyuni" data-alt-en="Traveller with coloured light rings on the Uyuni Salt Flat stargazing tour" decoding="async" loading="lazy" style="object-position:center 70%">
           <span class="when">03:30 – 07:00</span>
         </div>
@@ -558,6 +597,25 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
   </div>
 </section>
 
+<section id="ruta" class="ruta-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span lang="es">Full Day, parada por parada</span><span lang="en">Full Day, stop by stop</span></span>
+      <h2><span lang="es">Tu día en el salar</span><span lang="en">Your day on the salt flat</span></h2>
+      <p class="lead"><span lang="es">Salimos a las 10:30 desde tu alojamiento y volvemos a Uyuni por la tarde. Desliza para ver cada parada.</span><span lang="en">We leave your hotel at 10:30 and return to Uyuni in the afternoon. Swipe to see every stop.</span></p>
+    </div>
+    <ol class="stops" tabindex="0" aria-label="Paradas del Full Day">
+      <li><img width="1000" height="563" src="img/r-trenes.webp" alt="Locomotoras abandonadas en el Cementerio de Trenes de Uyuni" data-alt-en="Abandoned locomotives at the Uyuni Train Cemetery" loading="lazy" decoding="async"><div><b><span lang="es">Cementerio de Trenes</span><span lang="en">Train Cemetery</span></b><p><span lang="es">Locomotoras de vapor de hace más de un siglo, a 3 km de Uyuni.</span><span lang="en">Century-old steam engines, 3 km from Uyuni.</span></p></div></li>
+      <li><img width="1000" height="667" src="img/r-colchani.webp" alt="Casa de bloques de sal y camioneta antigua en Colchani" data-alt-en="Salt-block house and vintage truck in Colchani" loading="lazy" decoding="async"><div><b><span lang="es">Colchani</span><span lang="en">Colchani</span></b><p><span lang="es">El pueblo de la sal: cómo se procesa y artesanías.</span><span lang="en">The salt village: how salt is processed, and crafts.</span></p></div></li>
+      <li><img width="960" height="720" src="img/r-ojos.webp" alt="Ojo del Salar, pozo de agua burbujeante en la sal" data-alt-en="A salt 'eye', a bubbling water hole in the salt" loading="lazy" decoding="async"><div><b><span lang="es">Ojos del Salar</span><span lang="en">Salt eyes</span></b><p><span lang="es">Pozos de agua que burbujean desde debajo de la sal.</span><span lang="en">Water holes bubbling up from under the salt.</span></p></div></li>
+      <li><img width="1000" height="626" src="img/r-dakar.webp" alt="Monumento del Dakar hecho de sal en el Salar de Uyuni" data-alt-en="Salt-made Dakar monument on the Uyuni Salt Flat" loading="lazy" decoding="async"><div><b><span lang="es">Monumento Dakar</span><span lang="en">Dakar monument</span></b><p><span lang="es">El recuerdo del rally Dakar, esculpido en sal.</span><span lang="en">A tribute to the Dakar rally, carved in salt.</span></p></div></li>
+      <li><img width="1000" height="664" src="img/r-banderas.webp" alt="Banderas del mundo flameando en la Plaza de Banderas del salar" data-alt-en="World flags at the Plaza de Banderas on the salt flat" loading="lazy" decoding="async"><div><b><span lang="es">Plaza de Banderas</span><span lang="en">Flag square</span></b><p><span lang="es">Busca la bandera de tu país y llévate la foto.</span><span lang="en">Find your country's flag and take the photo.</span></p></div></li>
+      <li><img width="1400" height="1050" src="img/4x4-salar.webp" alt="Vehículo 4x4 sobre el Salar de Uyuni con cielo azul" data-alt-en="4x4 vehicle on the Uyuni Salt Flat under a blue sky" loading="lazy" decoding="async"><div><b><span lang="es">Fotos y espejo</span><span lang="en">Photos &amp; mirror</span></b><p><span lang="es">Fotos de perspectiva y, con lluvia, el efecto espejo.</span><span lang="en">Perspective photos and, after rain, the mirror effect.</span></p></div></li>
+      <li><img width="800" height="1200" src="img/r-incahuasi.webp" alt="Cactus gigantes de la Isla Incahuasi al atardecer" data-alt-en="Giant cacti on Incahuasi Island at sunset" loading="lazy" decoding="async"><div><b><span lang="es">Isla Incahuasi</span><span lang="en">Incahuasi Island</span></b><p><span lang="es">Cactus gigantes en medio del salar (opcional).</span><span lang="en">Giant cacti in the middle of the flat (optional).</span></p></div></li>
+    </ol>
+  </div>
+</section>
+
 <section id="videos" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
@@ -566,6 +624,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <p class="lead"><span lang="es">Grabados por viajeros en el Salar de Uyuni con efecto espejo, sin filtros.</span><span lang="en">Filmed by travellers on the Uyuni Salt Flat with the mirror effect, no filters.</span></p>
     </div>
     <div class="vids" tabindex="0" aria-label="Videos de los tours">
+      <figure class="vid"><video muted loop playsinline preload="none" poster="img/clip-4x4.webp" data-src="img/clip-4x4.mp4" aria-label="Vehículo 4x4 sobre el salar al atardecer"></video><figcaption><span lang="es">Nuestro 4x4 al atardecer</span><span lang="en">Our 4x4 at sunset</span></figcaption></figure>
       <figure class="vid"><video muted loop playsinline preload="none" poster="img/clip-espejo.webp" data-src="img/clip-espejo.mp4" aria-label="Grupo de viajeros reflejado en el efecto espejo del Salar de Uyuni"></video><figcaption><span lang="es">Efecto espejo</span><span lang="en">Mirror effect</span></figcaption></figure>
       <figure class="vid"><video muted loop playsinline preload="none" poster="img/clip-grupo.webp" data-src="img/clip-grupo.mp4" aria-label="Viajeros tomados de la mano sobre el salar inundado"></video><figcaption><span lang="es">El grupo sobre el cielo</span><span lang="en">The group on the sky</span></figcaption></figure>
       <figure class="vid"><video muted loop playsinline preload="none" poster="img/clip-atardecer.webp" data-src="img/clip-atardecer.mp4" aria-label="Atardecer reflejado en el Salar de Uyuni"></video><figcaption><span lang="es">Atardecer en el salar</span><span lang="en">Sunset on the salt flat</span></figcaption></figure>
@@ -599,6 +658,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <p class="lead"><span lang="es">En los tours de noche usamos luces y fotos de larga exposición. El resultado: corazones, círculos de colores y tu nombre escrito sobre el cielo estrellado.</span><span lang="en">On our night tours we use lights and long-exposure photos. The result: hearts, colour rings and your name written across the starry sky.</span></p>
     </div>
     <div class="luz-row" tabindex="0" aria-label="Fotos pintando con luz">
+      <figure><img width="900" height="1200" src="img/luz-corazon2.webp" alt="Pareja dentro de un corazón de luz roja reflejado en el salar" data-alt-en="Couple inside a red heart of light mirrored on the salt flat" decoding="async" loading="lazy"></figure>
       <figure><img width="800" height="1067" src="img/luz-corazon.webp" alt="Pareja dentro de un corazón de luz roja en la noche del salar" data-alt-en="Couple inside a red heart of light at night on the salt flat" decoding="async" loading="lazy"></figure>
       <figure><img width="800" height="1067" src="img/luz-grupo.webp" alt="Grupo de viajeros con círculos de luz de colores bajo las estrellas" data-alt-en="Group of travellers with coloured light rings under the stars" decoding="async" loading="lazy"></figure>
       <figure><img width="800" height="1067" src="img/luz-rosa.webp" alt="Viajero con alas de luz rosada reflejadas en el agua del salar" data-alt-en="Traveller with pink wings of light mirrored on the salt flat water" decoding="async" loading="lazy"></figure>
@@ -616,6 +676,10 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <p class="lead"><span lang="es">Toca una foto para verla en grande.</span><span lang="en">Tap a photo to see it full size.</span></p>
     </div>
     <div class="gal" id="gal">
+      <button type="button" class="wide" data-src="img/espejo-azul.webp"><img width="1170" height="754" src="img/espejo-azul.webp" alt="Efecto espejo con montañas reflejadas en el Salar de Uyuni" data-alt-en="Mirror effect with mountains reflected on the Uyuni Salt Flat" decoding="async" loading="lazy"><span class="cap"><span><span lang="es">Efecto espejo</span><span lang="en">Mirror effect</span></span><em>dic–abr</em></span></button>
+      <button type="button" class="wide" data-src="img/pareja-atardecer.webp"><img width="1400" height="1050" src="img/pareja-atardecer.webp" alt="Pareja de viajeros mirando el atardecer en el salar" data-alt-en="Couple of travellers watching the sunset on the salt flat" decoding="async" loading="lazy"><span class="cap"><span><span lang="es">Atardecer en el salar</span><span lang="en">Sunset on the flat</span></span></span></button>
+      <button type="button" class="wide" data-src="img/via-lactea.webp"><img width="1170" height="791" src="img/via-lactea.webp" alt="Vía Láctea sobre el horizonte del Salar de Uyuni" data-alt-en="Milky Way over the Uyuni Salt Flat horizon" decoding="async" loading="lazy"><span class="cap"><span><span lang="es">Vía Láctea</span><span lang="en">Milky Way</span></span></span></button>
+      <button type="button" class="wide" data-src="img/silueta-sol.webp"><img width="1170" height="823" src="img/silueta-sol.webp" alt="Silueta de viajero reflejada con el sol sobre el salar" data-alt-en="Traveller silhouette mirrored under the sun on the salt flat" decoding="async" loading="lazy"><span class="cap"><span><span lang="es">Tu reflejo en el cielo</span><span lang="en">Your reflection in the sky</span></span></span></button>
       <button type="button" class="wide" data-src="img/g-hexagonos.webp"><img width="1000" height="668" src="img/g-hexagonos.webp" alt="Hexágonos de sal del Salar de Uyuni con el volcán Tunupa al fondo" data-alt-en="Salt hexagons of the Uyuni Salt Flat with Tunupa volcano behind" decoding="async" loading="lazy"><span class="cap"><span><span lang="es">Hexágonos de sal</span><span lang="en">Salt hexagons</span></span><em>may–nov</em></span></button>
       <button type="button" class="wide" data-src="img/g-incahuasi.webp"><img width="1000" height="667" src="img/g-incahuasi.webp" alt="Cactus gigantes de la Isla Incahuasi frente al Salar de Uyuni" data-alt-en="Giant cacti on Incahuasi Island overlooking the Uyuni Salt Flat" decoding="async" loading="lazy"><span class="cap"><span>Isla Incahuasi</span><em>3.656 m</em></span></button>
       <button type="button" class="wide" data-src="img/g-colorada.webp"><img width="1000" height="667" src="img/g-colorada.webp" alt="Flamencos en la Laguna Colorada, Reserva Eduardo Avaroa" data-alt-en="Flamingos at Laguna Colorada, Eduardo Avaroa Reserve" decoding="async" loading="lazy"><span class="cap"><span>Laguna Colorada</span><em>4.278 m</em></span></button>
@@ -643,7 +707,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
     <ol class="steps">
       <li><b><span lang="es">Arma tu reserva</span><span lang="en">Plan your booking</span></b><p><span lang="es">Elige tour, fecha y número de personas en el formulario. Se crea un mensaje listo para enviar por WhatsApp.</span><span lang="en">Pick your tour, date and group size in the form. It writes a ready-to-send WhatsApp message.</span></p></li>
       <li><b><span lang="es">Te confirmamos</span><span lang="en">We confirm</span></b><p><span lang="es">Respondemos con el cupo y la hora de recojo en tu alojamiento.</span><span lang="en">We reply with availability and your hotel pickup time.</span></p></li>
-      <li><b><span lang="es">Pagas al iniciar</span><span lang="en">Pay at the start</span></b><p><span lang="es">En el Full Day, atardecer y amanecer pagas el día del tour, antes de salir, en efectivo o QR; si prefieres, puedes dejarlo pagado por adelantado. El tour de 3 días se asegura con un adelanto de 200 Bs (US$ 20) por persona.</span><span lang="en">For the Full Day, sunset and sunrise tours you pay on the day, before departure, in cash or by QR; you can also pay in advance if you prefer. The 3-day tour is secured with a US$ 20 (Bs 200) deposit per person.</span></p></li>
+      <li><b><span lang="es">Pagas al iniciar</span><span lang="en">Pay at the start</span></b><p><span lang="es">Pagas el día del tour, antes de salir, en efectivo o QR. No pedimos adelanto: para confirmar solo necesitamos tu nombre completo, carnet o pasaporte y tu número de botas.</span><span lang="en">You pay on the day, before departure, in cash or by QR. No deposit needed: to confirm we only need your full name, ID or passport number and your shoe size.</span></p></li>
     </ol>
     <div class="paybox">
       <span class="chip"><svg width="20" height="20"><use href="#i-cash"/></svg><span lang="es">Efectivo US$ o Bs</span><span lang="en">Cash US$ or Bs</span></span>
@@ -732,16 +796,19 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
         <div class="tablebox"><table>
           <thead><tr><th><span lang="es">Tour</span><span lang="en">Tour</span></th><th><span lang="es">Horario</span><span lang="en">Time</span></th><th>US$</th><th>Bs</th></tr></thead>
           <tbody>
-            <tr><td>Full Day <span lang="es">sin isla</span><span lang="en">without island</span></td><td>10:30</td><td class="n">35</td><td class="n">350</td></tr>
-            <tr><td>Full Day <span lang="es">con Isla Incahuasi</span><span lang="en">with Incahuasi Island</span></td><td>10:30</td><td class="n">40</td><td class="n">400</td></tr>
-            <tr><td>Full Day <span lang="es">con guía en inglés</span><span lang="en">with English guide</span></td><td>10:30</td><td class="n">65</td><td class="n">650</td></tr>
+            <tr><td>Full Day <span lang="es">con monumentos (sin isla)</span><span lang="en">landmarks (no island)</span></td><td>10:30</td><td class="n">42</td><td class="n">420</td></tr>
+            <tr><td>Full Day <span lang="es">sin isla, guía en inglés</span><span lang="en">no island, English guide</span></td><td>10:30</td><td class="n">52</td><td class="n">520</td></tr>
+            <tr><td>Full Day <span lang="es">con Isla Incahuasi</span><span lang="en">with Incahuasi Island</span></td><td>10:30</td><td class="n">52</td><td class="n">520</td></tr>
+            <tr><td>Full Day <span lang="es">con isla, guía en inglés</span><span lang="en">with island, English guide</span></td><td>10:30</td><td class="n">62</td><td class="n">620</td></tr>
+            <tr><td><span lang="es">2 días con Tomave, en español</span><span lang="en">2 days with Tomave, Spanish driver</span></td><td>10:30</td><td class="n">120</td><td class="n">1.200</td></tr>
+            <tr><td><span lang="es">2 días con Tomave, guía en inglés</span><span lang="en">2 days with Tomave, English guide</span></td><td>10:30</td><td class="n">150</td><td class="n">1.500</td></tr>
             <tr><td><span lang="es">3 días, chofer en español</span><span lang="en">3 days, Spanish-speaking driver</span></td><td>10:30</td><td class="n">200</td><td class="n">2.000</td></tr>
-            <tr><td><span lang="es">3 días, guía en inglés</span><span lang="en">3 days, English guide</span></td><td>10:30</td><td class="n">240</td><td class="n">2.400</td></tr>
+            <tr><td><span lang="es">3 días, guía en inglés</span><span lang="en">3 days, English guide</span></td><td>10:30</td><td class="n">250</td><td class="n">2.500</td></tr>
             <tr><td><span lang="es">Atardecer con estrellas</span><span lang="en">Sunset &amp; stargazing</span></td><td>16:30 – 20:00</td><td class="n">45</td><td class="n">450</td></tr>
             <tr><td><span lang="es">Estrellas y amanecer</span><span lang="en">Stars &amp; sunrise</span></td><td>03:30 – 07:00</td><td class="n">45</td><td class="n">450</td></tr>
           </tbody>
         </table></div>
-        <p class="small" style="margin-top:10px"><span lang="es">Tipo de cambio fijo: <b>1 US$ = 10 Bs</b>. Puedes pagar en bolivianos o en dólares: efectivo, QR o transferencia en dólares.</span><span lang="en">Fixed exchange rate: <b>US$ 1 = Bs 10</b>. Pay in bolivianos or US dollars: cash, QR or USD bank transfer.</span></p>
+        <p class="small" style="margin-top:10px"><span lang="es">Tipo de cambio fijo: <b>1 US$ = 10 Bs</b>. Puedes pagar en bolivianos o en dólares: efectivo, QR o transferencia en dólares. Menores de 5 años no pagan; desde los 5 años, tarifa normal.</span><span lang="en">Fixed exchange rate: <b>US$ 1 = Bs 10</b>. Pay in bolivianos or US dollars: cash, QR or USD bank transfer. Children under 5 travel free; from age 5, the normal rate applies.</span></p>
       </div>
       <div>
         <h3><span lang="es">Privado, US$ por persona</span><span lang="en">Private, US$ per person</span></h3>
@@ -769,7 +836,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
           <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">Recojo en tu alojamiento en Uyuni</span><span lang="en">Pickup at your hotel in Uyuni</span></span></li>
           <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">Vehículo 4x4 y conductor-guía</span><span lang="en">4x4 vehicle and driver-guide</span></span></li>
           <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">Almuerzo en el Full Day</span><span lang="en">Lunch on the Full Day tour</span></span></li>
-          <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">3 días: comidas, 2 noches de alojamiento y bolsa de dormir</span><span lang="en">3 days: meals, 2 nights' lodging and sleeping bag</span></span></li>
+          <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">2 y 3 días: comidas y alojamiento (3 días: 2 noches y bolsa de dormir)</span><span lang="en">2 and 3 days: meals and lodging (3 days: 2 nights and sleeping bag)</span></span></li>
           <li><svg width="18" height="18" style="color:var(--laguna)"><use href="#i-check"/></svg><span><span lang="es">Botas de goma en época de lluvias</span><span lang="en">Rubber boots in the rainy season</span></span></li>
         </ul>
       </div>
@@ -845,8 +912,8 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <div><a class="btn btn-line" href="/"><span lang="es">Ver la posada</span><span lang="en">See the guesthouse</span></a></div>
     </div>
     <div class="rooms">
-      <div class="room"><span lang="es">Individual, por noche</span><span lang="en">Single, per night</span><b>80 Bs</b></div>
-      <div class="room"><span lang="es">Pareja, por noche</span><span lang="en">Double, per night</span><b>120 Bs</b></div>
+      <div class="room"><span lang="es">Por persona, por noche</span><span lang="en">Per person, per night</span><b>80 Bs</b></div>
+      <div class="room"><span lang="es">Grupos de 6 o más con tour</span><span lang="en">Groups of 6+ with a tour</span><b>50 Bs</b></div>
     </div>
   </div>
 </section>
@@ -858,13 +925,13 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <h2><span lang="es">Lo que nos preguntan antes de reservar</span><span lang="en">What travellers ask before booking</span></h2>
     </div>
     <div class="faq">
-      <details><summary><span lang="es">¿Cuánto cuesta el tour Full Day al Salar de Uyuni?</span><span lang="en">How much is the Uyuni Salt Flat Full Day tour?</span></summary><p><span lang="es">En grupo compartido cuesta 350 Bs (US$ 35) por persona sin Isla Incahuasi y 400 Bs (US$ 40) con la isla. Con guía en inglés, 650 Bs (US$ 65). Incluye recojo en tu alojamiento, 4x4 y almuerzo.</span><span lang="en">On a shared tour it is Bs 350 (US$ 35) per person without Incahuasi Island and Bs 400 (US$ 40) with the island. With an English-speaking guide, Bs 650 (US$ 65). Hotel pickup, 4x4 and lunch are included.</span></p></details>
-      <details><summary><span lang="es">¿Tengo que pagar algo por adelantado?</span><span lang="en">Do I pay anything in advance?</span></summary><p><span lang="es">En el Full Day y en los tours de atardecer y amanecer, no: reservas por WhatsApp y pagas el día del tour, antes de salir. Si prefieres, puedes pagar el total por adelantado. Para el tour de 3 días pedimos un adelanto de 200 Bs (US$ 20) por persona, que se devuelve si cancelas con más de 48 horas.</span><span lang="en">For the Full Day, sunset and sunrise tours, no: book on WhatsApp and pay on the day, before departure. You can also pay the full amount in advance if you prefer. For the 3-day tour we ask for a US$ 20 (Bs 200) deposit per person, refunded if you cancel more than 48 hours ahead.</span></p></details>
+      <details><summary><span lang="es">¿Cuánto cuesta el tour Full Day al Salar de Uyuni?</span><span lang="en">How much is the Uyuni Salt Flat Full Day tour?</span></summary><p><span lang="es">En grupo compartido cuesta 420 Bs (US$ 42) por persona con los monumentos, sin Isla Incahuasi, y 520 Bs (US$ 52) con la isla. Con guía en inglés se suman 100 Bs: 520 Bs sin isla y 620 Bs con isla. Incluye recojo en tu alojamiento, 4x4 y almuerzo.</span><span lang="en">On a shared tour it is Bs 420 (US$ 42) per person with the landmarks, without Incahuasi Island, and Bs 520 (US$ 52) with the island. An English-speaking guide adds Bs 100: Bs 520 without the island and Bs 620 with it. Hotel pickup, 4x4 and lunch are included.</span></p></details>
+      <details><summary><span lang="es">¿Tengo que pagar algo por adelantado?</span><span lang="en">Do I pay anything in advance?</span></summary><p><span lang="es">No. En todos los tours reservas por WhatsApp y pagas el día del tour, antes de salir. Para confirmar solo te pedimos tu nombre completo, carnet o pasaporte y tu número de botas.</span><span lang="en">No. On every tour you book on WhatsApp and pay on the day, before departure. To confirm we only need your full name, ID or passport number and your shoe size.</span></p></details>
       <details><summary><span lang="es">¿Aceptan tarjeta?</span><span lang="en">Do you take cards?</span></summary><p><span lang="es">Por ahora no. Aceptamos efectivo en bolivianos o en dólares (1 US$ = 10 Bs), QR para cuentas de bancos bolivianos y transferencia en dólares (desde bancos de EE. UU. o apps como Wise). Hay cajeros en Uyuni, pero no en la ruta.</span><span lang="en">Not yet. We take cash in bolivianos or US dollars (US$ 1 = Bs 10), QR for Bolivian bank accounts, and USD bank transfer (from US banks or apps like Wise). Uyuni has ATMs, but there are none on the route.</span></p></details>
-      <details><summary><span lang="es">¿Qué pasa si cambio de planes?</span><span lang="en">What if my plans change?</span></summary><p><span lang="es">Avísanos por WhatsApp lo antes posible para liberar tu cupo o cambiar la fecha. Si pagaste algo por adelantado y cancelas con más de 48 horas, te devolvemos todo; con menos tiempo, retenemos el adelanto del tour de 3 días, o 200 Bs (US$ 20) por reserva en los tours de un día. Si el tour no puede salir por clima o bloqueos, te devolvemos todo o cambiamos la fecha.</span><span lang="en">Message us on WhatsApp as early as you can so we can free your seat or move your date. If you paid anything in advance and cancel more than 48 hours ahead, you get it all back; with less notice we keep the 3-day tour deposit, or US$ 20 (Bs 200) per booking on one-day tours. If a tour can't run because of weather or road closures, you get a full refund or a new date.</span></p></details>
+      <details><summary><span lang="es">¿Qué pasa si cambio de planes?</span><span lang="en">What if my plans change?</span></summary><p><span lang="es">Avísanos por WhatsApp lo antes posible para liberar tu cupo o cambiar la fecha. Si pagaste algo por adelantado y cancelas con más de 48 horas, te devolvemos todo; con menos tiempo, retenemos 200 Bs (US$ 20) por reserva. Si el tour no puede salir por clima o bloqueos, te devolvemos todo o cambiamos la fecha.</span><span lang="en">Message us on WhatsApp as early as you can so we can free your seat or move your date. If you paid anything in advance and cancel more than 48 hours ahead, you get it all back; with less notice we keep US$ 20 (Bs 200) per booking. If a tour can't run because of weather or road closures, you get a full refund or a new date.</span></p></details>
       <details><summary><span lang="es">¿Qué diferencia hay entre compartido y privado?</span><span lang="en">Shared or private: what's the difference?</span></summary><p><span lang="es">En el compartido viajas con otros turistas, hasta 6 por vehículo. En el privado el vehículo es solo para tu grupo y puedes ajustar los tiempos de cada parada.</span><span lang="en">Shared means joining other travellers, up to 6 per vehicle. Private means the vehicle is only for your group and you can adjust the time at each stop.</span></p></details>
       <details><summary><span lang="es">¿Y si llueve?</span><span lang="en">What if it rains?</span></summary><p><span lang="es">El tour sale igual y la lluvia trae el efecto espejo. Si el agua cierra algún camino, el guía ajusta la ruta. Los tours de estrellas no salen con cielo nublado ni en luna llena; en ese caso te ofrecemos otra fecha.</span><span lang="en">Tours still run, and rain brings the mirror effect. If water closes a road, the guide adjusts the route. Stargazing tours don't run under cloud or a full moon; we'll offer you another date.</span></p></details>
-      <details><summary><span lang="es">¿Pueden ir niños?</span><span lang="en">Can children come?</span></summary><p><span lang="es">Sí al Full Day y a los tours de atardecer y estrellas. Para el de 3 días, consúltanos por la altura y el frío.</span><span lang="en">Yes for the Full Day and the sunset and stargazing tours. For the 3-day tour, ask us first because of altitude and cold.</span></p></details>
+      <details><summary><span lang="es">¿Pueden ir niños?</span><span lang="en">Can children come?</span></summary><p><span lang="es">Sí al Full Day y a los tours de atardecer y estrellas. Menores de 5 años no pagan; desde los 5 años pagan tarifa normal porque ocupan un asiento. Para el de 3 días, consúltanos por la altura y el frío.</span><span lang="en">Yes for the Full Day and the sunset and stargazing tours. Children under 5 travel free; from age 5 they pay the normal rate because they take a seat. For the 3-day tour, ask us first because of altitude and cold.</span></p></details>
     </div>
   </div>
 </section>
@@ -914,13 +981,18 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
 
   var TOURS = {
     fullday:{es:"Full Day Salar de Uyuni",en:"Uyuni Salt Flat Full Day",time:"10:30",
-      opts:[{id:"sin",es:"Sin Isla Incahuasi",en:"Without Incahuasi Island",usd:35,bs:350},
-            {id:"isla",es:"Con Isla Incahuasi",en:"With Incahuasi Island",usd:40,bs:400},
-            {id:"ingles",es:"Con isla y guía en inglés",en:"With island and English guide",usd:65,bs:650,english:true}],
+      opts:[{id:"sin",es:"Con monumentos, sin isla",en:"Landmarks, without Incahuasi Island",usd:42,bs:420},
+            {id:"sinen",es:"Sin isla, guía en inglés",en:"Without island, English guide",usd:52,bs:520,english:true},
+            {id:"isla",es:"Con Isla Incahuasi",en:"With Incahuasi Island",usd:52,bs:520},
+            {id:"ingles",es:"Con isla y guía en inglés",en:"With island and English guide",usd:62,bs:620,english:true}],
       priv:[260,140,95,75,60,60],privEn:80},
+    dos:{es:"Salar y Tomave, 2 días",en:"Salt Flat & Tomave, 2 days",time:"10:30",
+      opts:[{id:"es",es:"En español",en:"Spanish-speaking driver",usd:120,bs:1200},
+            {id:"en",es:"Guía en inglés",en:"English guide",usd:150,bs:1500,english:true}],
+      priv:null,privEn:0},
     tres:{es:"Salar y Lagunas, 3 días",en:"Salt Flat & Lagoons, 3 days",time:"10:30",
       opts:[{id:"es",es:"Chofer en español",en:"Spanish-speaking driver",usd:200,bs:2000},
-            {id:"en",es:"Guía en inglés",en:"English guide",usd:240,bs:2400,english:true}],
+            {id:"en",es:"Guía en inglés",en:"English guide",usd:250,bs:2500,english:true}],
       priv:[1150,620,440,340,290,290],privEn:110},
     atardecer:{es:"Atardecer con estrellas",en:"Sunset & stargazing",time:"16:30 – 20:00",
       opts:[{id:"es",es:"Guía en español",en:"Spanish guide",usd:45,bs:450},
@@ -971,6 +1043,8 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
     if(m==="shared"){
       usd = op.usd*pax; bs = op.bs*pax;
       note = lang==="es" ? "Compartido: US$ "+op.usd+" ("+fmt(op.bs)+" Bs) por persona." : "Shared: US$ "+op.usd+" ("+fmt(op.bs)+" Bs) per person.";
+    } else if(!t.priv){
+      note = lang==="es" ? "Privado: te cotizamos por WhatsApp." : "Private: we'll quote you on WhatsApp.";
     } else if(pax<=6){
       var pp = t.priv[pax-1];
       usd = pp*pax + (op.english ? t.privEn : 0); bs = usd*10;
@@ -1123,10 +1197,11 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
 })();
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TravelAgency","name":"Posada Rossy Tours","url":"https://www.rossyuyuni.com/tours","address":{"@type":"PostalAddress","addressLocality":"Uyuni","addressRegion":"Potosí","addressCountry":"BO"},"priceRange":"US$ 35 – US$ 240",
+{"@context":"https://schema.org","@type":"TravelAgency","name":"Posada Rossy Tours","url":"https://www.rossyuyuni.com/tours","address":{"@type":"PostalAddress","addressLocality":"Uyuni","addressRegion":"Potosí","addressCountry":"BO"},"priceRange":"US$ 42 – US$ 250",
 "makesOffer":[
-{"@type":"Offer","name":"Full Day Salar de Uyuni, sin isla","price":"35","priceCurrency":"USD"},
-{"@type":"Offer","name":"Full Day Salar de Uyuni con Isla Incahuasi","price":"40","priceCurrency":"USD"},
+{"@type":"Offer","name":"Full Day Salar de Uyuni con monumentos, sin isla","price":"42","priceCurrency":"USD"},
+{"@type":"Offer","name":"Full Day Salar de Uyuni con Isla Incahuasi","price":"52","priceCurrency":"USD"},
+{"@type":"Offer","name":"Salar y Tomave 2 días","price":"120","priceCurrency":"USD"},
 {"@type":"Offer","name":"Salar y Lagunas 3 días","price":"200","priceCurrency":"USD"},
 {"@type":"Offer","name":"Atardecer con estrellas","price":"45","priceCurrency":"USD"},
 {"@type":"Offer","name":"Estrellas y amanecer","price":"45","priceCurrency":"USD"}]}
@@ -1160,7 +1235,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
   })();
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta el tour Full Day al Salar de Uyuni?", "acceptedAnswer": {"@type": "Answer", "text": "En grupo compartido cuesta 350 Bs (US$ 35) por persona sin Isla Incahuasi y 400 Bs (US$ 40) con la isla. Con guía en inglés, 650 Bs (US$ 65). Incluye recojo en tu alojamiento, 4x4 y almuerzo."}}, {"@type": "Question", "name": "¿Tengo que pagar algo por adelantado?", "acceptedAnswer": {"@type": "Answer", "text": "En el Full Day y en los tours de atardecer y amanecer, no: reservas por WhatsApp y pagas el día del tour, antes de salir. Si prefieres, puedes pagar el total por adelantado. Para el tour de 3 días pedimos un adelanto de 200 Bs (US$ 20) por persona, que se devuelve si cancelas con más de 48 horas."}}, {"@type": "Question", "name": "¿Aceptan tarjeta?", "acceptedAnswer": {"@type": "Answer", "text": "Por ahora no. Aceptamos efectivo en bolivianos o en dólares (1 US$ = 10 Bs), QR para cuentas de bancos bolivianos y transferencia en dólares (desde bancos de EE. UU. o apps como Wise). Hay cajeros en Uyuni, pero no en la ruta."}}, {"@type": "Question", "name": "¿Qué pasa si cambio de planes?", "acceptedAnswer": {"@type": "Answer", "text": "Avísanos por WhatsApp lo antes posible para liberar tu cupo o cambiar la fecha. Si pagaste algo por adelantado y cancelas con más de 48 horas, te devolvemos todo; con menos tiempo, retenemos el adelanto del tour de 3 días, o 200 Bs (US$ 20) por reserva en los tours de un día. Si el tour no puede salir por clima o bloqueos, te devolvemos todo o cambiamos la fecha."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre compartido y privado?", "acceptedAnswer": {"@type": "Answer", "text": "En el compartido viajas con otros turistas, hasta 6 por vehículo. En el privado el vehículo es solo para tu grupo y puedes ajustar los tiempos de cada parada."}}, {"@type": "Question", "name": "¿Y si llueve?", "acceptedAnswer": {"@type": "Answer", "text": "El tour sale igual y la lluvia trae el efecto espejo. Si el agua cierra algún camino, el guía ajusta la ruta. Los tours de estrellas no salen con cielo nublado ni en luna llena; en ese caso te ofrecemos otra fecha."}}, {"@type": "Question", "name": "¿Pueden ir niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí al Full Day y a los tours de atardecer y estrellas. Para el de 3 días, consúltanos por la altura y el frío."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta el tour Full Day al Salar de Uyuni?", "acceptedAnswer": {"@type": "Answer", "text": "En grupo compartido cuesta 420 Bs (US$ 42) por persona con los monumentos, sin Isla Incahuasi, y 520 Bs (US$ 52) con la isla. Con guía en inglés se suman 100 Bs: 520 Bs sin isla y 620 Bs con isla. Incluye recojo en tu alojamiento, 4x4 y almuerzo."}}, {"@type": "Question", "name": "¿Tengo que pagar algo por adelantado?", "acceptedAnswer": {"@type": "Answer", "text": "No. En todos los tours reservas por WhatsApp y pagas el día del tour, antes de salir. Para confirmar solo te pedimos tu nombre completo, carnet o pasaporte y tu número de botas."}}, {"@type": "Question", "name": "¿Aceptan tarjeta?", "acceptedAnswer": {"@type": "Answer", "text": "Por ahora no. Aceptamos efectivo en bolivianos o en dólares (1 US$ = 10 Bs), QR para cuentas de bancos bolivianos y transferencia en dólares (desde bancos de EE. UU. o apps como Wise). Hay cajeros en Uyuni, pero no en la ruta."}}, {"@type": "Question", "name": "¿Qué pasa si cambio de planes?", "acceptedAnswer": {"@type": "Answer", "text": "Avísanos por WhatsApp lo antes posible para liberar tu cupo o cambiar la fecha. Si pagaste algo por adelantado y cancelas con más de 48 horas, te devolvemos todo; con menos tiempo, retenemos 200 Bs (US$ 20) por reserva. Si el tour no puede salir por clima o bloqueos, te devolvemos todo o cambiamos la fecha."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre compartido y privado?", "acceptedAnswer": {"@type": "Answer", "text": "En el compartido viajas con otros turistas, hasta 6 por vehículo. En el privado el vehículo es solo para tu grupo y puedes ajustar los tiempos de cada parada."}}, {"@type": "Question", "name": "¿Y si llueve?", "acceptedAnswer": {"@type": "Answer", "text": "El tour sale igual y la lluvia trae el efecto espejo. Si el agua cierra algún camino, el guía ajusta la ruta. Los tours de estrellas no salen con cielo nublado ni en luna llena; en ese caso te ofrecemos otra fecha."}}, {"@type": "Question", "name": "¿Pueden ir niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí al Full Day y a los tours de atardecer y estrellas. Menores de 5 años no pagan; desde los 5 años pagan tarifa normal porque ocupan un asiento. Para el de 3 días, consúltanos por la altura y el frío."}}]}
 </script>
 <script>
 /* Movimiento e interacción (v3). Todo se desactiva si el visitante pide menos movimiento. */
