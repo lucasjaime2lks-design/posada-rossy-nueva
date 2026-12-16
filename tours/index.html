@@ -418,6 +418,25 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
 @keyframes faqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .faq summary::after{transition:transform .25s ease}
 .faq details[open] summary::after{transform:rotate(180deg)}
+
+/* Opiniones */
+.op-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+@media (max-width:860px){.op-grid{grid-template-columns:1fr}}
+.op-intro{display:flex;flex-direction:column;gap:14px}
+.op-score{display:flex;align-items:center;gap:14px;margin-top:6px;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);max-width:440px}
+.op-score b{font:800 44px var(--display);color:var(--laguna);line-height:1}
+.op-score span{color:var(--muted);font-size:15px;line-height:1.35}
+.op-card{background:var(--sky);color:var(--on-sky);border-radius:20px;padding:30px 28px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;box-shadow:0 24px 50px rgba(19,33,61,.22)}
+.op-card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(242,181,74,.35),transparent 70%)}
+.op-empty{color:var(--gold)}
+.op-card h3{font-size:34px}
+.op-card p{color:var(--on-sky-muted)}
+.op-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.op-card .btn-line{color:var(--on-sky);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.op-qr{display:flex;align-items:center;gap:14px;margin-top:10px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
+.op-qr img{background:#fff;border-radius:10px;padding:6px;flex:none}
+.op-qr span{font-size:14px;color:var(--on-sky-muted)}
+@media (hover:none){.op-qr{display:none}}
 </style>
 </head>
 <body>
@@ -439,6 +458,7 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
       <a class="l" href="#fotos"><span lang="es">Fotos</span><span lang="en">Photos</span></a>
       <a class="l" href="#tarifas"><span lang="es">Tarifas</span><span lang="en">Rates</span></a>
       <a class="l" href="#info"><span lang="es">Información</span><span lang="en">Good to know</span></a>
+      <a class="l" href="#opiniones"><span lang="es">Opiniones</span><span lang="en">Reviews</span></a>
       <a class="l" href="#faq"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" id="lang-es" aria-pressed="true">ES</button>
@@ -929,6 +949,41 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
   </div>
 </section>
 
+<section id="opiniones" class="op-sec">
+  <div class="wrap">
+    <div class="op-grid">
+      <div class="op-intro">
+        <span class="eyebrow"><span lang="es">Opiniones de viajeros</span><span lang="en">Traveller reviews</span></span>
+        <h2><span lang="es">Tu opinión cuenta</span><span lang="en">Your opinion matters</span></h2>
+        <p class="lead"><span lang="es">Nuestros tours son nuevos y todavía no tenemos reseñas publicadas. Preferimos decírtelo con sinceridad antes que inventarlas. Si viajas con nosotros, cuéntale al mundo cómo te fue: buena o mala, tu opinión ayuda a otros viajeros y a nosotros a mejorar.</span><span lang="en">Our tours are new and we don't have published reviews yet. We'd rather tell you honestly than make them up. If you travel with us, tell the world how it went: good or bad, your review helps other travellers and helps us improve.</span></p>
+        <div class="op-score">
+          <b>9,0</b>
+          <span><span lang="es">de 10 en Booking para nuestra posada, Posada Rossy</span><span lang="en">out of 10 on Booking for our guesthouse, Posada Rossy</span></span>
+        </div>
+      </div>
+      <div class="op-card">
+        <div class="op-empty" aria-hidden="true">
+          <svg viewBox="0 0 120 22" width="150" height="28"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M11 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L11 15.4 5.7 18.4l1.2-6L2.4 8.3l6-.7z"/><path transform="translate(24 0)" d="M11 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L11 15.4 5.7 18.4l1.2-6L2.4 8.3l6-.7z"/><path transform="translate(48 0)" d="M11 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L11 15.4 5.7 18.4l1.2-6L2.4 8.3l6-.7z"/><path transform="translate(72 0)" d="M11 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L11 15.4 5.7 18.4l1.2-6L2.4 8.3l6-.7z"/><path transform="translate(96 0)" d="M11 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L11 15.4 5.7 18.4l1.2-6L2.4 8.3l6-.7z"/></g></svg>
+        </div>
+        <h3><span lang="es">¿Ya hiciste el tour?</span><span lang="en">Already took the tour?</span></h3>
+        <p><span lang="es">Deja tu opinión sincera en Google. Toma un minuto.</span><span lang="en">Leave your honest review on Google. It takes a minute.</span></p>
+        <div class="op-acts">
+          <a class="btn btn-pri" id="op-google" href="https://g.page/r/CYkkB-zJurknEBM/review" target="_blank" rel="noopener"><span lang="es">Opinar en Google</span><span lang="en">Review us on Google</span></a>
+          <a class="btn btn-line" id="op-wa" href="https://wa.me/59157297275?text=Hola%20%2F%20Hi!%20Mi%20opini%C3%B3n%20del%20tour%20%2F%20My%20tour%20review%3A%20" target="_blank" rel="noopener"><span lang="es">Contarnos por WhatsApp</span><span lang="en">Tell us on WhatsApp</span></a>
+        </div>
+        <div class="op-qr">
+          <img src="/tours/img/qr-resena.svg" width="112" height="112" alt="Código QR para dejar una opinión en Google" data-alt-en="QR code to leave a Google review" loading="lazy" decoding="async">
+          <span><span lang="es">¿Estás en la computadora? Escanea con tu celular.</span><span lang="en">On a computer? Scan with your phone.</span></span>
+        </div>
+      </div>
+    </div>
+    <!-- Reseñas reales: copiar aquí solo reseñas verdaderas, con nombre, país, fuente y fecha.
+    <div class="op-list">
+      <figure class="op-rev"><div class="st" aria-label="5 de 5">★★★★★</div><blockquote>Texto de la reseña</blockquote><figcaption>Nombre · País · Google, dic 2026</figcaption></figure>
+    </div> -->
+  </div>
+</section>
+
 <section id="faq">
   <div class="wrap">
     <div class="sec-head">
@@ -1239,7 +1294,8 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
     document.addEventListener("click", function(e){
       var t=e.target.closest && e.target.closest("a,button"); if (!t) return;
       var h=t.getAttribute("href")||"";
-      if (h.indexOf("wa.me")>-1){ track("reserva_whatsapp",{boton:"pagina_tours", tour:(document.getElementById("f-tour")||{}).value||"", idioma:document.documentElement.lang}); }
+      if (t.id==="op-google"){ track("opinion_google",{}); }
+      else if (h.indexOf("wa.me")>-1){ track("reserva_whatsapp",{boton:"pagina_tours", tour:(document.getElementById("f-tour")||{}).value||"", idioma:document.documentElement.lang}); }
       else if (t.classList.contains("pick")){ track("elegir_tour",{tour:t.getAttribute("data-tour")}); }
       else if (t.id==="s-copy"){ track("copiar_reserva",{}); }
     }, true);
