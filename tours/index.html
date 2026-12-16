@@ -275,6 +275,10 @@ tr:last-child td{border-bottom:0}
 .posada{background:var(--laguna-soft)}
 .posada .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
 @media (max-width:820px){.posada .wrap{grid-template-columns:1fr}}
+.room small{display:block;font:500 13px var(--mono);color:var(--laguna);margin-top:4px}
+.perks{grid-column:1/-1;list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.perks li{position:relative;padding-left:26px;color:var(--muted)}
+.perks li::before{content:"";position:absolute;left:2px;top:.45em;width:14px;height:8px;border-left:2.4px solid var(--laguna);border-bottom:2.4px solid var(--laguna);transform:rotate(-45deg)}
 .rooms{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .room{background:var(--surface);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:2px}
 .room b{font-family:var(--display);font-size:40px;font-weight:800;line-height:1}
@@ -908,14 +912,19 @@ gtag("js",new Date());gtag("config","G-JRFC960VC3");
     <div style="display:flex;flex-direction:column;gap:14px">
       <span class="eyebrow" style="color:var(--laguna)"><span lang="es">Dónde dormir</span><span lang="en">Where to stay</span></span>
       <h2><span lang="es">Hospédate en Posada Rossy</span><span lang="en">Stay at Posada Rossy</span></h2>
-      <p class="lead"><span lang="es">Duerme con nosotros la noche antes del tour y te recogemos en la puerta. Habitaciones sencillas y cálidas, con baño compartido.</span><span lang="en">Stay with us the night before your tour and we pick you up at the door. Simple, warm rooms with shared bathroom.</span></p>
+      <p class="lead"><span lang="es">Duerme con nosotros la noche antes del tour y te recogemos en la puerta. Habitaciones privadas sencillas y cálidas, con baño compartido y cocina para huéspedes.</span><span lang="en">Stay with us the night before your tour and we pick you up at the door. Simple, warm private rooms with a shared bathroom and a guest kitchen.</span></p>
       <div><a class="btn btn-line" href="/"><span lang="es">Ver la posada</span><span lang="en">See the guesthouse</span></a></div>
     </div>
     <div class="rooms">
-      <div class="room"><span lang="es">1 persona, por noche</span><span lang="en">1 guest, per night</span><b>80 Bs</b></div>
-      <div class="room"><span lang="es">2 personas, por noche</span><span lang="en">2 guests, per night</span><b>120 Bs</b></div>
-      <div class="room"><span lang="es">3 personas, por noche</span><span lang="en">3 guests, per night</span><b>160 Bs</b></div>
-      <div class="room"><span lang="es">4 personas, por noche</span><span lang="en">4 guests, per night</span><b>200 Bs</b></div>
+      <div class="room"><span lang="es">1 persona, por noche</span><span lang="en">1 guest, per night</span><b>80 Bs</b><small lang="es">habitación privada</small><small lang="en">private room</small></div>
+      <div class="room"><span lang="es">2 personas, por noche</span><span lang="en">2 guests, per night</span><b>120 Bs</b><small lang="es">60 Bs por persona</small><small lang="en">60 Bs per person</small></div>
+      <div class="room"><span lang="es">3 personas, por noche</span><span lang="en">3 guests, per night</span><b>160 Bs</b><small lang="es">53 Bs por persona</small><small lang="en">53 Bs per person</small></div>
+      <div class="room"><span lang="es">4 personas, por noche</span><span lang="en">4 guests, per night</span><b>200 Bs</b><small lang="es">50 Bs por persona</small><small lang="en">50 Bs per person</small></div>
+      <ul class="perks">
+        <li><span lang="es">Cocina compartida para preparar tu comida y ahorrar</span><span lang="en">Shared kitchen to cook your own meals and save</span></li>
+        <li><span lang="es">Si haces el tour con nosotros: guardamos tus maletas gratis</span><span lang="en">Booking your tour with us: free luggage storage</span></li>
+        <li><span lang="es">Al volver del salar, ducha caliente sin costo</span><span lang="en">Back from the salt flats, a free hot shower</span></li>
+      </ul>
     </div>
   </div>
 </section>

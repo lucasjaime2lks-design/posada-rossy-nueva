@@ -13,10 +13,10 @@ from bs4 import BeautifulSoup
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://www.rossyuyuni.com"
 TITLE = "Posada Rossy · Guesthouse in Uyuni from 80 Bs | Salt Flats Tours"
-DESC = ("Posada Rossy, a family-run guesthouse in Uyuni, Bolivia. Single room 80 Bs, "
-        "couple 120 Bs per night. Hot shower 24 h, WiFi and shared kitchen. Book directly on WhatsApp.")
+DESC = ("Posada Rossy, a family-run guesthouse in Uyuni, Bolivia. Private room for two 120 Bs "
+        "(60 Bs per person), single 80 Bs. Hot shower 24 h, WiFi and shared kitchen. Book directly on WhatsApp.")
 OG_TITLE = "Posada Rossy · Guesthouse in Uyuni, Bolivia"
-OG_DESC = "Single 80 Bs, couple 120 Bs per night. Book directly on WhatsApp."
+OG_DESC = "Private rooms from 50 Bs per person, shared kitchen and hot shower 24 h. Book directly on WhatsApp."
 LD_DESC = "Family-run guesthouse in Uyuni with hot shower 24 h, WiFi and shared kitchen. Uyuni Salt Flats tours."
 ARIA = {
     "Principal": "Main", "Menú": "Menu", "Filtrar fotos": "Filter photos", "Reseñas": "Reviews",
