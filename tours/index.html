@@ -322,11 +322,20 @@ footer b{color:#fff;font:700 22px var(--display)}
 footer a{color:#fff}
 .fab{transition:opacity .3s,transform .3s}.fab.off{opacity:0;transform:translateY(20px);pointer-events:none}
 .fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:35;box-shadow:0 12px 30px rgba(0,0,0,.28);min-height:56px}
-.cookies{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:45;max-width:560px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 50px rgba(0,0,0,.25);display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;font-size:15px}
-.cookies p{flex:1 1 260px;color:var(--ink-2)}
-.cookies button{min-height:44px;padding:8px 18px;border-radius:999px;font:700 15px var(--body);cursor:pointer;border:1px solid var(--line);background:#fff}
-.cookies button.ok{background:var(--ink);border-color:var(--ink);color:#fff}
-body.has-cookies .fab{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+.cookies{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;width:min(340px,calc(100% - 32px));background:rgba(251,248,243,.97);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 14px 40px rgba(0,0,0,.22);display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.45;animation:ckIn .45s cubic-bezier(.2,.7,.2,1) both}
+.cookies[hidden]{display:none}
+body.has-cookies .fab{bottom:calc(160px + env(safe-area-inset-bottom,0px))}
+@keyframes ckIn{from{opacity:0;transform:translateY(16px)}}
+.cookies p{color:var(--ink-2)}
+.cookies a{color:var(--ink);font-weight:700}
+.ck-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cookies button{min-height:44px;padding:0 14px;border-radius:999px;font:800 13.5px var(--body);cursor:pointer;border:1.5px solid var(--ink);background:transparent;color:var(--ink);transition:background .2s,color .2s}
+.cookies button:hover,.cookies button.ok{background:var(--ink);color:#fff}
+.ck-open{background:none;border:0;padding:0;color:#fff;font:inherit;text-decoration:underline;cursor:pointer;text-align:left}
+@media (max-width:560px){
+  .cookies{left:0;right:0;bottom:0;width:auto;border-radius:16px 16px 0 0;border-width:1px 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));gap:8px;font-size:13px}
+  body.has-cookies .fab{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
+}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -653,6 +662,7 @@ body.has-cookies .fab{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
       <span><span lang="es">Hospedaje</span><span lang="en">Guesthouse</span>: <a href="https://wa.me/59174256578" target="_blank" rel="noopener">+591 74256578</a></span>
       <a href="/">rossyuyuni.com</a>
       <a href="/privacidad/"><span lang="es">Política de privacidad y cookies</span><span lang="en">Privacy and cookie policy</span></a>
+      <button type="button" class="ck-open" id="ck-open"><span lang="es">Cambiar cookies</span><span lang="en">Cookie settings</span></button>
     </div>
     <p style="flex-basis:100%;font-size:13px;margin:0;color:#8E929B"><span lang="es">Fotos: viajeros de Posada Rossy; </span><span lang="en">Photos: Posada Rossy travellers; </span>Pakutaso (pakutaso.com); Wikimedia Commons (Isla Incahuasi, Laguna Colorada), CC BY-SA.</p>
   </div>
@@ -663,8 +673,8 @@ body.has-cookies .fab{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
 <dialog id="dg" aria-labelledby="dg-t"><button class="dg-x" type="button" aria-label="Cerrar / Close" id="dg-x">×</button><div id="dg-c"></div></dialog>
 
 <div class="cookies" id="cookies" role="region" aria-label="Cookies" hidden>
-  <p><span lang="es">Usamos cookies de Google Analytics solo para contar visitas. No vendemos tus datos.</span><span lang="en">We use Google Analytics cookies only to count visits. We never sell your data.</span> <a href="/privacidad/"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a></p>
-  <div style="display:flex;gap:8px"><button type="button" id="ck-no"><span lang="es">Rechazar</span><span lang="en">Decline</span></button><button type="button" id="ck-si" class="ok"><span lang="es">Aceptar</span><span lang="en">Accept</span></button></div>
+  <p><span lang="es">Usamos cookies solo para contar visitas.</span><span lang="en">We use cookies only to count visits.</span> <a href="/privacidad/"><span lang="es">Más información</span><span lang="en">Learn more</span></a></p>
+  <div class="ck-btns"><button type="button" id="ck-no"><span lang="es">Rechazar</span><span lang="en">Decline</span></button><button type="button" id="ck-si" class="ok"><span lang="es">Aceptar</span><span lang="en">Accept</span></button></div>
 </div>
 
 <script>
@@ -878,7 +888,9 @@ setLang(qp||saved||((navigator.language||"es").slice(0,2)==="es"?"es":"en"));
 /* cookies + events */
 var box=$("cookies"), ck=null; try{ck=localStorage.getItem("rossy-cookies");}catch(e){}
 function close(val){try{localStorage.setItem("rossy-cookies",val);}catch(e){} if(window.gtag)gtag("consent","update",{analytics_storage:val==="si"?"granted":"denied"}); box.hidden=true; document.body.classList.remove("has-cookies");}
-if(!ck){box.hidden=false;document.body.classList.add("has-cookies");}
+function ckShow(){box.hidden=false;document.body.classList.add("has-cookies");}
+if(!ck)setTimeout(ckShow,2500);
+$("ck-open").onclick=ckShow;
 $("ck-si").onclick=function(){close("si");}; $("ck-no").onclick=function(){close("no");};
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a"); if(!a||!window.gtag) return; var h=a.getAttribute("href")||"";
  if(a.id==="op-google") gtag("event","opinion_google",{}); else if(a.id==="s-wa") gtag("event","reserva_whatsapp",{boton:"cotizador",tour:st.tour,modo:st.mode}); else if(a.id==="stay") gtag("event","reserva_posada",{}); else if(h.indexOf("wa.me")>-1) gtag("event","reserva_whatsapp",{boton:"otro"});});
