@@ -3,569 +3,161 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coquesa Salt Lodge</title>
-<meta name="claude:search" content="Sitio web de un hotel con paredes de sal y diez habitaciones junto al Salar de Uyuni, al pie del volcán Tunupa. Permite elegir camas, sumar comidas, calcular el total y consultar por WhatsApp, en español, inglés y portugués. Portada con agua interactiva, un día del salar en fotos y un volcán ilustrado con paradas.">
-<meta name="description" content="Hotel con paredes de sal y 10 habitaciones al pie del volcán Tunupa, en la orilla norte del Salar de Uyuni. Cama desde 80 Bs por noche, calefacción, agua caliente y WiFi. Abierto desde el 1 de enero de 2027.">
+<title>Coqueza Salt Lodge: hotel de sal junto al volcán Tunupa, Bolivia</title>
+<meta name="claude:search" content="Sitio web de un hospedaje de sal en Coqueza, junto al Salar de Uyuni y el volcán Tunupa. Permite elegir fechas, camas y comidas, calcular el total y reservar por WhatsApp en español, inglés, portugués y francés. Incluye experiencias, galería, paquetes, preguntas y una página para agencias.">
+<meta name="description" content="Duerme en una casa de sal en Coqueza (Coquesa), al pie del volcán Tunupa y a orillas del Salar de Uyuni. Cama desde 80 Bs, calefacción y agua caliente. Reserva directa.">
 <link rel="canonical" href="https://www.rossyuyuni.com/coqueza/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e2a35'/%3E%3Cpath d='M5 15 13 6l4 4 3-2 7 7z' fill='%23fff'/%3E%3Cpath d='M5 18h22l-7 6-3-2-4 4z' fill='%23fff' opacity='.45'/%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Coquesa Salt Lodge · Salar de Uyuni">
-<meta property="og:description" content="Un hotel con paredes de sal al pie del volcán Tunupa. Cama desde 80 Bs por noche.">
-<meta property="og:url" content="https://www.rossyuyuni.com/coqueza/">
-<meta property="og:image" content="https://www.rossyuyuni.com/coqueza/img/og.jpg">
-<meta name="theme-color" content="#0e2a35">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Marcellus&display=swap">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Hotel","name":"Coquesa Salt Lodge","url":"https://www.rossyuyuni.com/coqueza/","image":"https://www.rossyuyuni.com/coqueza/img/og.jpg","telephone":"+591 74256578","numberOfRooms":10,"priceRange":"Desde 80 Bs por cama","address":{"@type":"PostalAddress","streetAddress":"Junto a la plaza principal","addressLocality":"Coqueza","addressRegion":"Potosí","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-19.901436,"longitude":-67.626162},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"WiFi","value":true},{"@type":"LocationFeatureSpecification","name":"Calefacción","value":true},{"@type":"LocationFeatureSpecification","name":"Agua caliente","value":true}]}
-</script>
-<style>
-/* Colores del lugar: noche del salar, sal, rosado del atardecer y rojo quinua */
-:root{--noche:#0e2a35;--noche2:#174250;--sal:#fff;--rosa:#fbe1d9;--tinta:#12262e;--suave:#4b626b;--linea:#d9dfde;--acento:#b81f45;--titulo:"Marcellus",Georgia,serif;--texto:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--sal);color:var(--tinta);color-scheme:light;font:17px/1.6 var(--texto);overflow-x:clip}
-img,svg{display:block;max-width:100%}
-h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
-h2{font-size:clamp(34px,5vw,54px)}h3{font-size:25px}
-p{margin:0;max-width:62ch;text-wrap:pretty}
-a{color:inherit}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer;background:none;border:0;padding:0}
-:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
-.oscuro :focus-visible,.hero :focus-visible,.dia :focus-visible{outline-color:#fff}
-.b{padding-block:clamp(64px,9vw,128px);padding-inline:max(5vw,20px)}
-.c{max-width:1200px;margin-inline:auto}
-.btn{text-align:center;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;background:var(--acento);color:#fff;border-radius:3px;text-decoration:none;font-weight:600;line-height:1.2;transition:filter .25s,transform .25s}
-.btn:hover{filter:brightness(1.14);transform:translateY(-2px)}
-.btn.l{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
-
-/* Menú */
-.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:26px;padding:12px max(5vw,20px);color:#fff;transition:background .35s}
-.nav.s{background:var(--noche)}
-.marca{display:flex;align-items:center;gap:11px;margin-right:auto;font:400 20px/1.1 var(--titulo);text-decoration:none}
-.marca svg{width:34px;flex:none}
-.nav nav{display:flex;gap:24px}
-.nav nav a{text-decoration:none;font-size:16px;font-weight:500;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 1.5px no-repeat;transition:background-size .3s}
-.nav nav a:hover{background-size:100% 1.5px}
-.idi{display:flex}.idi button{min-width:36px;height:44px;font-size:14px;font-weight:600;opacity:.72}
-.idi button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
-.nav .btn{min-height:44px;padding:8px 20px;font-size:16px}
-@media(max-width:1000px){.nav nav{display:none}}
-@media(max-width:560px){.nav{gap:10px;padding-inline:16px}.marca{font-size:17px;gap:8px}.marca svg{width:28px}.nav .btn{display:none}}
-
-/* Portada */
-.hero{position:relative;min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:clamp(120px,17vh,190px) max(5vw,20px) 104px;color:#fff;background:var(--noche);overflow:hidden;isolation:isolate}
-.hero>img,.hero>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero>canvas{opacity:0;transition:opacity .9s}.hero>canvas.on{opacity:1}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#0e2a35d9 0,#0e2a3566 38%,#0e2a3500 58%,#0e2a3599 100%)}
-.hero h1{font-size:clamp(46px,8.4vw,112px);line-height:.98;letter-spacing:-.015em}
-.hero .lead{font-size:clamp(18px,2vw,22px);line-height:1.5;margin-top:20px;max-width:35ch}
-.rapida{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px}
-.rapida .acc{display:flex;flex-wrap:wrap;gap:12px}
-.rapida p{font-size:16px;font-weight:500}
-@media(max-width:700px){.rapida{grid-template-columns:1fr}.rapida .btn{flex:1}}
-
-/* Entrada */
-.intro{display:grid;grid-template-columns:1.25fr 1fr;gap:28px clamp(32px,6vw,96px);align-items:end}
-.intro p{font-size:19px;color:var(--suave)}
-.cifras{display:grid;grid-template-columns:repeat(4,1fr);margin:clamp(44px,6vw,80px) 0 0;border-top:1.5px solid var(--tinta)}
-.cifras div{padding:22px 18px 0 0}
-.cifras b{display:block;font:400 clamp(46px,7vw,88px)/1 var(--titulo)}
-.cifras small{font-size:clamp(20px,2.6vw,32px)}
-.cifras span{display:block;margin-top:8px;font-size:16px;line-height:1.35;color:var(--suave)}
-@media(max-width:800px){.intro{grid-template-columns:1fr}.cifras{grid-template-columns:1fr 1fr;row-gap:20px}}
-
-/* Un día */
-.dia{position:relative;min-height:min(92svh,860px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;color:#fff;background:var(--noche);isolation:isolate;overflow:hidden}
-.dia img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0}
-.dia::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0e2a35b8 0,#0e2a3540 45%,#0e2a35e0 100%)}
-.dia .c{width:100%}
-.mom{display:grid}.mom>div{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .5s,transform .5s,visibility .5s}
-.mom>.on{opacity:1;visibility:visible;transform:none}
-.mom p{margin-top:12px;font-size:19px;max-width:44ch}
-.reloj{margin-top:30px}
-.reloj .n{display:flex;justify-content:space-between}
-.reloj button{min-height:44px;font-weight:600;font-size:16px;opacity:.78}.reloj button.on{opacity:1}
-input[type=range]{appearance:none;width:100%;height:44px;margin:0;background:none;cursor:grab;display:block}
-input[type=range]::-webkit-slider-runnable-track{height:2px;background:#fff}
-input[type=range]::-moz-range-track{height:2px;background:#fff}
-input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;margin-top:-14px;border-radius:50%;background:#fff;box-shadow:0 0 0 9px #ffffff40}
-input[type=range]::-moz-range-thumb{width:30px;height:30px;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 9px #ffffff40}
-
-/* Habitaciones */
-.cab{display:grid;grid-template-columns:1.1fr 1fr;gap:20px clamp(32px,6vw,96px);align-items:end}
-.cab p{color:var(--suave)}
-@media(max-width:800px){.cab{grid-template-columns:1fr}}
-.pieza{position:relative;background:var(--noche);overflow:hidden}
-.pieza img{width:100%;aspect-ratio:16/9;max-height:820px;object-fit:cover}
-.cama{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff;color:var(--tinta);box-shadow:0 4px 18px #0007;transition:background .3s,color .3s,transform .3s}
-.cama::before{content:"+";font:400 32px/1 var(--texto)}.cama:hover{transform:scale(1.08)}
-.cama[aria-pressed=true]{background:var(--acento);color:#fff;box-shadow:0 0 0 8px #ffffff59}.cama[aria-pressed=true]::before{content:"✓";font-size:26px}
-.otras{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-top:32px}.otras img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
-@media(max-width:600px){.cama{width:46px;height:46px;margin:-23px 0 0 -23px}.cama::before{font-size:25px}.cama[aria-pressed=true]{box-shadow:0 0 0 5px #ffffff66}.otras{gap:10px;padding-top:20px}}
-/* Hotel y pueblo */
-.sal .grande{margin:0;height:min(78svh,760px);overflow:hidden}.sal .grande img{width:100%;height:100%;object-fit:cover}
-@media(max-width:700px){.sal .grande{height:300px}}
-.tira{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:44px;margin-right:calc(-1*max(5vw,20px));padding-right:20px;scrollbar-width:none}
-.tira::-webkit-scrollbar{display:none}.tira figure{flex:0 0 min(78%,560px);margin:0;scroll-snap-align:start}
-.tira img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:3px}.tira figcaption{margin-top:12px;font-weight:600}
-.mueve{display:flex;align-items:center;gap:10px;margin-top:18px}.mueve small{margin-right:auto;font-size:15px;color:var(--suave)}
-.mueve button{width:50px;height:50px;border:1.5px solid var(--tinta);border-radius:50%;font-size:20px;transition:background .25s,color .25s}.mueve button:hover{background:var(--noche);color:#fff}
-.cuenta{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-block:26px;border-bottom:1.5px solid var(--tinta)}
-.cuenta b{font:400 clamp(30px,4vw,44px)/1.1 var(--titulo);display:block}
-.cuenta span{color:var(--suave)}
-.serv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px}
-.serv li{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--linea)}
-.serv svg,.ico{width:32px;fill:none;stroke:var(--acento);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.serv strong{display:block;font-size:18px;line-height:1.3}.serv span{font-size:16px;color:var(--suave);line-height:1.45;display:block;margin-top:3px}
-@media(max-width:900px){.serv{grid-template-columns:1fr 1fr}}@media(max-width:560px){.serv{grid-template-columns:1fr}.serv li{padding:18px 0}}
-
-/* Comidas */
-.rosa{background:var(--rosa)}.comedor{width:100%;height:clamp(240px,42vw,600px);object-fit:cover;object-position:50% 80%}
-.platos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:clamp(36px,5vw,64px)}
-.plato{display:flex;flex-direction:column;text-align:left;background:#fff;padding:28px;border-radius:3px;transition:transform .3s,background .3s,color .3s}
-.plato:hover{transform:translateY(-4px)}
-.plato svg{width:100%;height:150px;margin-bottom:22px}
-.plato p{margin:8px 0 22px;color:var(--suave);font-size:16px;line-height:1.5}
-.plato .pie{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.plato .pie b{font:400 28px/1 var(--titulo)}.plato .pie i{font-style:normal;font-weight:600;color:var(--acento)}
-.plato[aria-pressed=true]{background:var(--noche);color:#fff}.plato[aria-pressed=true] p{color:#d5e0e3}.plato[aria-pressed=true] i{color:#fff}
-@media(max-width:800px){.platos{grid-template-columns:1fr}.plato{display:grid;grid-template-columns:92px 1fr;column-gap:18px;padding:20px}.plato svg{height:92px;grid-row:1/4;margin:0}.plato p{margin:6px 0 12px}}
-.nota{margin-top:26px;font-size:18px}.nota b{font-weight:700}
-
-/* Tunupa */
-.tun{display:grid;grid-template-columns:1.35fr 1fr;background:#f3b9a6}
-.tun>svg{width:100%;height:100%;min-height:clamp(420px,58vw,760px)}
-.tun .lado{background:var(--noche);color:#fff;padding:clamp(48px,6vw,84px) max(4vw,20px)}
-.tun .lado>p{margin:16px 0 26px;color:#d5e0e3}
-.par{border-top:1px solid #ffffff3d}
-.par button{display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:14px;min-height:52px;padding:12px 0;text-align:left;font-size:18px;font-weight:600}
-.par button span{font-weight:500;font-size:16px;color:#d5e0e3;white-space:nowrap}
-.par div{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}.par div p{overflow:hidden;visibility:hidden;color:#e6edef;font-size:16px;transition:visibility .4s}
-.par.on div{grid-template-rows:1fr}.par.on div p{visibility:visible}.par.on div p::after{content:"";display:block;height:18px}
-.pt{cursor:pointer}.pt .p{fill:#fff;stroke:var(--noche);stroke-width:3;transition:r .3s,fill .3s}.pt.on .p{fill:var(--acento);r:15px}.pt .o{fill:none;stroke:#fff;stroke-width:2.5;opacity:0;transition:opacity .3s}.pt.on .o{opacity:1}
-@media(max-width:900px){.tun{grid-template-columns:1fr}.tun>svg{height:440px;min-height:0}}
-
-/* Reserva */
-.res{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,6vw,88px);margin-top:44px}
-.res label,.res legend{font-weight:600;font-size:16px;padding:0}
-.res fieldset{border:0;margin:0;padding:0}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;align-content:start}
-.campos .t{grid-column:1/-1}
-.campos input[type=date],.campos input[type=text]{display:block;width:100%;height:54px;margin-top:8px;padding:0 14px;font-size:17px;background:#fff;border:1.5px solid #8b9ca2;border-radius:3px;color:var(--tinta)}
-.paso{display:flex;align-items:center;margin-top:8px;height:54px;border:1.5px solid #8b9ca2;border-radius:3px}
-.paso button{width:54px;height:100%;font-size:26px;line-height:1}.paso button:hover{color:var(--acento)}
-.paso output{flex:1;text-align:center;font-size:20px;font-weight:600}
-.chk{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.chk label{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px;border:1.5px solid #8b9ca2;border-radius:3px;cursor:pointer}
-.chk label:has(:checked){background:var(--noche);border-color:var(--noche);color:#fff}
-.chk input{width:18px;height:18px;margin:0;accent-color:var(--acento)}
-.tot{background:var(--noche);color:#fff;padding:clamp(26px,3.4vw,44px);border-radius:3px;align-self:start}
-.tot dl{margin:20px 0 0}.tot dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #ffffff33}
-.tot dd{margin:0;white-space:nowrap;font-weight:600}
-.tot .g{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:24px 0}
-.tot .g b{font:400 clamp(42px,5vw,60px)/1 var(--titulo)}.tot .btn{width:100%;font-size:18px}
-.tot p{margin-top:16px;font-size:16px;color:#d5e0e3;line-height:1.5}
-@media(max-width:860px){.res{grid-template-columns:1fr}}
-
-/* Llegar */
-.lleg{display:grid;grid-template-columns:1fr 1.05fr;background:var(--rosa)}
-.lleg img{width:100%;height:100%;object-fit:cover;object-position:38% 50%;min-height:340px}
-.lleg>div{padding:clamp(56px,7vw,110px) max(5vw,20px)}
-.lleg ol{margin:28px 0;padding:0;list-style:none;border-top:1.5px solid var(--tinta)}
-.lleg li{padding:18px 0;border-bottom:1px solid #12262e33}.lleg li strong{display:block;font-size:19px}
-.lleg .av{font-weight:500}.lleg .acc{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
-.lleg small{font-size:15px}
-@media(max-width:900px){.lleg{grid-template-columns:1fr}.lleg img{height:300px;min-height:0}}
-
-.faq{display:grid;grid-template-columns:1fr 1.7fr;gap:32px clamp(32px,6vw,96px)}
-.faq details{border-bottom:1px solid var(--linea)}.faq details:first-child{border-top:1.5px solid var(--tinta)}
-.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:14px 0;font-size:20px;font-weight:600;line-height:1.3;cursor:pointer;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";width:13px;height:13px;flex:none;margin:0 6px;border:solid var(--acento);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
-.faq [open] summary::after{transform:rotate(225deg)}
-.faq details p{padding-bottom:24px;color:var(--suave)}
-@media(max-width:800px){.faq{grid-template-columns:1fr}}
-
-footer{position:relative;isolation:isolate;color:#fff;background:#05090c;overflow:hidden}
-footer>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-footer::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#05090c66,#05090c99 50%,#05090ce6)}
-footer h2{font-size:clamp(38px,7vw,84px);max-width:13ch}
-footer .btn{margin-top:32px}
-.fin{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:clamp(90px,14vw,190px);padding-top:22px;border-top:1px solid #ffffff59;font-size:16px}
-.fin span:first-child{margin-right:auto}
-
-.wa{position:fixed;right:18px;bottom:18px;z-index:15;display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;background:#0b7a43;color:#fff;box-shadow:0 6px 22px #0005;transition:transform .25s}
-.wa:hover{transform:scale(1.08)}.wa svg{width:32px}
-.sube{transform:translateY(26px)}.sube.v{transform:none;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-
-/* Panel para personalizar: solo sale en la vista previa */
-#abrir{position:fixed;left:18px;bottom:18px;z-index:16;min-height:48px;padding:8px 18px;border-radius:3px;background:#fff;color:var(--tinta);font-weight:600;font-size:16px;box-shadow:0 6px 22px #0004}
-#panel{position:fixed;z-index:30;left:18px;bottom:18px;width:min(350px,calc(100vw - 36px));max-height:min(660px,calc(100svh - 36px));overflow:auto;padding:22px;border-radius:4px;background:#fff;color:var(--tinta);box-shadow:0 14px 60px #0007;font-size:16px;line-height:1.4}
-@media(max-width:700px){#panel{left:0;bottom:0;width:100%;max-height:52svh;border-radius:12px 12px 0 0}}
-#abrir[hidden],#panel[hidden]{display:none}
-#panel h3{font-size:24px;margin-bottom:4px}#panel label,#panel .r>span{display:block;font-weight:600;margin-top:14px}
-#panel input{display:block;width:100%;height:44px;margin-top:5px;padding:0 10px;font-size:16px;border:1.5px solid #8b9ca2;border-radius:3px;background:#fff}
-#panel .dos{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-#panel .op{display:flex;gap:8px;margin-top:6px}
-#panel .op button{flex:1;height:46px;border-radius:3px;border:1.5px solid #8b9ca2;background-size:cover;background-position:center;font-size:19px}
-#panel .op [aria-pressed=true]{outline:3px solid var(--tinta);outline-offset:2px}
-#panel .fila{display:flex;gap:10px;margin-top:20px}#panel .fila .btn{flex:1;padding:8px 10px;font-size:16px;min-height:46px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important}.sube{transform:none}}
-</style>
+<link rel="alternate" hreflang="es" href="https://www.rossyuyuni.com/coqueza/">
+<link rel="alternate" hreflang="en" href="https://www.rossyuyuni.com/coqueza/en/">
+<link rel="alternate" hreflang="pt" href="https://www.rossyuyuni.com/coqueza/pt/">
+<link rel="alternate" hreflang="fr" href="https://www.rossyuyuni.com/coqueza/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.rossyuyuni.com/coqueza/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23102d3d'/%3E%3Cpath d='M5 15 13 6l4 4 3-2 7 7z' fill='%23f8f7f2'/%3E%3Cpath d='M5 18h22l-7 6-3-2-4 4z' fill='%23c79a54'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Coqueza Salt Lodge">
+<meta property="og:title" content="Coqueza Salt Lodge: hotel de sal junto al volcán Tunupa, Bolivia"><meta property="og:description" content="Donde el cielo y la sal se encuentran.">
+<meta property="og:url" content="https://www.rossyuyuni.com/coqueza/"><meta property="og:image" content="https://www.rossyuyuni.com/coqueza/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_BO"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#102d3d">
+<link rel="preload" as="image" href="img/portada.webp" imagesrcset="img/portada-800.webp 800w, img/portada.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&text=0123456789&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Hotel","name":"Coqueza Salt Lodge","alternateName":"Coquesa Salt Lodge","slogan":"Donde el cielo y la sal se encuentran.","description":"Duerme en una casa de sal en Coqueza (Coquesa), al pie del volcán Tunupa y a orillas del Salar de Uyuni. Cama desde 80 Bs, calefacción y agua caliente. Reserva directa.","url":"https://www.rossyuyuni.com/coqueza/","image":["https://www.rossyuyuni.com/coqueza/img/og.jpg","https://www.rossyuyuni.com/coqueza/img/sala.webp","https://www.rossyuyuni.com/coqueza/img/habitacion.webp"],"telephone":"+59174256578","numberOfRooms":10,"priceRange":"80 Bs","currenciesAccepted":"BOB","address":{"@type":"PostalAddress","streetAddress":"Plaza principal","addressLocality":"Coqueza","addressRegion":"Potosí","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-19.901436,"longitude":-67.626162},"hasMap":"https://maps.app.goo.gl/BN9eZq9zYUNmyUjU9","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Agua caliente","value":true},{"@type":"LocationFeatureSpecification","name":"Calefacción","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi de alta velocidad","value":true}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Dónde está Coqueza Salt Lodge?","acceptedAnswer":{"@type":"Answer","text":"Junto a la plaza principal de Coqueza (también escrito Coquesa), al pie del volcán Tunupa, en la orilla norte del Salar de Uyuni."}},{"@type":"Question","name":"¿Las habitaciones tienen baño privado?","acceptedAnswer":{"@type":"Answer","text":"No. Hay tres baños compartidos para las diez habitaciones, con agua caliente."}},{"@type":"Question","name":"¿El desayuno está incluido?","acceptedAnswer":{"@type":"Answer","text":"No, se paga aparte, igual que el almuerzo y la cena. Los agregas al reservar."}},{"@type":"Question","name":"¿Hay internet?","acceptedAnswer":{"@type":"Answer","text":"Sí, WiFi de alta velocidad."}},{"@type":"Question","name":"¿Qué ropa debo llevar?","acceptedAnswer":{"@type":"Answer","text":"Abrigo grueso, gorro y guantes para la noche; lentes oscuros, sombrero y protector solar para el día. En época de lluvias, botas de goma."}},{"@type":"Question","name":"¿Cuál es la mejor temporada?","acceptedAnswer":{"@type":"Answer","text":"De mayo a noviembre el salar está seco y se cruza mejor. De diciembre a abril puede verse el efecto espejo, pero el agua a veces cierra el camino."}},{"@type":"Question","name":"¿Me afectará la altura?","acceptedAnswer":{"@type":"Answer","text":"El salar está a unos 3.650 metros. El primer día camina despacio, toma agua y evita el alcohol. Si tienes problemas del corazón o de los pulmones, o estás embarazada, consulta antes con tu médico."}},{"@type":"Question","name":"¿Se puede visitar el volcán Tunupa?","acceptedAnswer":{"@type":"Answer","text":"Sí. El primer mirador queda a unas dos horas a pie. Para el borde del cráter ve con un guía local."}},{"@type":"Question","name":"¿Cómo funcionan las reservas?","acceptedAnswer":{"@type":"Answer","text":"Eliges fechas y camas, nos envías el mensaje por WhatsApp y te confirmamos si hay lugar. Sin esa confirmación todavía no hay reserva."}},{"@type":"Question","name":"¿Reciben grupos y agencias?","acceptedAnswer":{"@type":"Answer","text":"Sí, hasta 30 personas. Escríbenos desde la página para agencias."}}]}]</script>
 </head>
-<body>
-
+<body data-base="" data-vista="">
 <header class="nav" id="nav">
-  <a class="marca" href="#inicio"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M1 12 11 1l5 5 4-3 13 9z" fill="#fff"/><path d="M1 15h32l-13 7-4-2-5 5z" fill="#fff" opacity=".45"/></svg><span data-n>Coquesa Salt Lodge</span></a>
-  <nav aria-label="Principal"><a href="#dormir" data-t="n1">Dormir</a><a href="#comer" data-t="n2">Comer</a><a href="#explorar" data-t="n3">Explorar</a><a href="#llegar" data-t="n4">Cómo llegar</a></nav>
-  <div class="idi" role="group" aria-label="Idioma"><button data-l="es" aria-pressed="true" aria-label="Español">ES</button><button data-l="en" aria-pressed="false" aria-label="English">EN</button><button data-l="pt" aria-pressed="false" aria-label="Português">PT</button></div>
-  <a class="btn" href="#reservar" data-t="n5">Reservar</a>
+  <a class="marca" href="#inicio"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M1 12 11 1l5 5 4-3 13 9z" fill="#f8f7f2"/><path d="M1 15h32l-13 7-4-2-5 5z" fill="#c79a54"/></svg><span>Coqueza Salt Lodge</span></a>
+  <button class="ham" id="ham" aria-expanded="false" aria-controls="menu"><span class="sr" data-t="menu">Menú</span><i></i><i></i></button>
+  <nav id="menu"><a href="#alojamiento" data-t="n1">El alojamiento</a><a href="#habitaciones" data-t="n2">Habitaciones</a><a href="#experiencias" data-t="n3">Experiencias</a><a href="#galeria" data-t="n4">Galería</a><a href="#llegar" data-t="n5">Cómo llegar</a><a href="#agencias" data-ag data-t="n6">Agencias</a></nav>
+  <div class="idi" role="group" aria-label="Idioma / Language"><a href="" hreflang="es" lang="es" data-l="es" aria-current="true" aria-label="ES, español">ES</a><a href="en/" hreflang="en" lang="en" data-l="en" aria-label="EN, English">EN</a><a href="pt/" hreflang="pt" lang="pt" data-l="pt" aria-label="PT, português">PT</a><a href="fr/" hreflang="fr" lang="fr" data-l="fr" aria-label="FR, français">FR</a></div>
+  <a class="btn" href="#reservar" data-t="reservar">Reservar</a>
 </header>
 
-<main id="inicio">
+<main id="inicio" class="casa">
 <section class="hero" id="hero">
-  <img id="foto" src="img/portada.webp" alt="El volcán Tunupa reflejado en el agua del Salar de Uyuni" fetchpriority="high">
+  <img src="img/portada.webp" srcset="img/portada-800.webp 800w, img/portada.webp 1600w" sizes="100vw" width="1600" height="1068" alt="El Tunupa reflejado en el agua" data-a="i_portada" decoding="async" id="foto" fetchpriority="high">
   <canvas id="agua" aria-hidden="true"></canvas>
-  <div>
-    <h1 data-n>Coquesa Salt Lodge</h1>
-    <p class="lead" data-t="h1">Un hotel con paredes de sal al pie del volcán Tunupa, en la orilla norte del Salar de Uyuni. No vengas a verlo de pasada: quédate a dormir a su lado.</p>
-  </div>
-  <div class="rapida">
-    <p data-t="h2">Recibimos huéspedes desde el 1 de enero de 2027.</p>
-    <div class="acc"><a class="btn" href="#reservar" data-t="h3">Calcular mi estadía</a><a class="btn l" href="#dormir" data-t="h4">Ver habitaciones</a></div>
-  </div>
+  <div class="ht"><h1><span data-t="h1a">Duerme en una casa de sal.</span> <span data-t="h1b">Despierta en otro mundo.</span></h1><p data-t="h2">Descubre Coqueza, una comunidad andina a los pies del volcán Tunupa, y vive el Salar de Uyuni desde una perspectiva diferente.</p><a class="mas" href="#alojamiento" data-t="h3">Descubrir el alojamiento</a></div>
+  <div class="hb"><p class="abre" data-t="abre">Recibimos huéspedes desde el 1 de enero de 2027.</p><form class="barra" id="barra">
+    <label><span data-t="llegada">Llegada</span><input type="date" id="h-ll"></label><label><span data-t="salida">Salida</span><input type="date" id="h-sa"></label>
+    <label><span data-t="huesp">Huéspedes</span><select id="h-hu"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label>
+    <button class="btn" data-t="consultar">Consultar disponibilidad</button>
+  </form></div>
 </section>
 
-<section class="b"><div class="c">
-  <div class="intro sube">
-    <h2 data-t="i1">El tour de un día vuelve a Uyuni por la tarde. Tú te quedas.</h2>
-    <p data-t="i2">Quien duerme en Coquesa se queda con el silencio, las estrellas y la primera luz sobre el volcán. Después hay cama abrigada, agua caliente y mesa puesta, junto a la plaza del pueblo.</p>
-  </div>
-  <div class="cifras">
-    <div><b>10</b><span data-t="c1">habitaciones de tres camas</span></div>
-    <div><b>30</b><span data-t="c2">huéspedes como máximo</span></div>
-    <div><b>3</b><span data-t="c3">baños compartidos con agua caliente</span></div>
-    <div><b><span data-p="cama" style="all:unset">80</span> <small>Bs</small></b><span data-t="c4">por cama y por noche</span></div>
-  </div>
-</div></section>
-
-<section class="sal">
-  <figure class="grande"><img src="img/sala.webp" alt="Sala del hotel con paredes de bloques de sal, tejidos andinos y vasijas de barro" loading="lazy"></figure>
-  <div class="b"><div class="c">
-    <div class="cab sube"><h2 data-t="g1">Paredes de sal, tejidos de lana</h2><p data-t="g2">Los muros están hechos con bloques del propio salar. Las mesas y las bases de las camas también son de bloque, y los aguayos ponen el color.</p></div>
-    <div class="tira" id="tira" tabindex="0" role="region" aria-label="Fotos del hotel y del pueblo">
-      <figure><img src="img/recepcion.webp" alt="Recepción redonda de bloques de sal con aguayo y vasijas" loading="lazy"><figcaption data-t="k1">La recepción</figcaption></figure>
-      <figure><img src="img/mesa.webp" alt="Mesa larga con mantel andino en la sala" loading="lazy"><figcaption data-t="k2">La mesa larga de la sala</figcaption></figure>
-      <figure><img src="img/corredor.webp" alt="Corredor con gradas que lleva a los baños" loading="lazy"><figcaption data-t="k3">El corredor hacia los baños</figcaption></figure>
-      <figure><img src="img/plaza.webp" alt="Plaza de Coquesa con cactus gigantes y glorietas de paja" loading="lazy"><figcaption data-t="k4">La plaza, a un paso</figcaption></figure>
-      <figure><img src="img/calle.webp" alt="Calle del pueblo con el muro de arcos de la iglesia y llamas" loading="lazy"><figcaption data-t="k5">Llamas en la calle del pueblo</figcaption></figure>
-    </div>
-    <div class="mueve"><small data-t="g3">Fotos con retoque digital.</small><button data-v="-1" aria-label="Anterior">←</button><button data-v="1" aria-label="Siguiente">→</button></div>
-  </div></div>
+<section class="hist" id="alojamiento">
+  <figure class="f1 par"><img src="img/sala.webp" srcset="img/sala-800.webp 800w, img/sala.webp 1672w" sizes="(max-width:900px) 100vw, 66vw" width="1672" height="941" alt="Sala y recepción de bloques de sal" data-a="i_sala" decoding="async" loading="lazy"></figure>
+  <div class="tx sube"><h2 data-t="s1">Una casa de sal con alma andina</h2><p data-t="s2">En la comunidad de Coqueza, entre la inmensidad del Salar de Uyuni y las montañas del altiplano, encontrarás un lugar para descansar, compartir y descubrir una forma diferente de viajar.</p><p data-t="s3">Aquí la sal es parte de la arquitectura: está en los muros, en las mesas y en la base de cada cama. Los aguayos ponen el color, y la tranquilidad del pueblo hace el resto.</p></div>
+  <figure class="f2"><img src="img/recepcion.webp" srcset="img/recepcion-800.webp 800w, img/recepcion.webp 1100w" sizes="(max-width:900px) 70vw, 34vw" width="1100" height="619" alt="La recepción con aguayos y vasijas" data-a="i_recepcion" decoding="async" loading="lazy"></figure>
+  <dl class="cif"><div><dt>10</dt><dd data-t="c1">habitaciones con tres camas</dd></div><div><dt>30</dt><dd data-t="c2">huéspedes como máximo</dd></div><div><dt>3</dt><dd data-t="c3">baños compartidos</dd></div><div><dt data-p="precioCama">80 Bs</dt><dd data-t="c4">por cama y por noche</dd></div></dl>
 </section>
+<section class="cita osc"><p class="c" data-t="s4">Cuando los demás regresan a la ciudad, tu verdadera experiencia comienza.</p></section>
 
-<section class="dia b oscuro" id="dia">
-  <img src="img/amanecer.webp" alt="" style="opacity:1"><img src="img/mediodia.webp" alt=""><img src="img/atardecer.webp" alt=""><img src="img/noche.webp" alt="">
-  <div class="c"><h2 data-t="d0">Un día junto al salar</h2></div>
-  <div class="c">
-    <div class="mom" id="mom">
-      <div class="on"><h3 data-t="d1">El volcán se enciende primero</h3><p data-t="d1p">La luz toca la cumbre del Tunupa y baja despacio hasta la sal. Sal con abrigo: es la hora más fría y la más bonita.</p></div>
-      <div><h3 data-t="d2">Blanco hasta donde alcanza la vista</h3><p data-t="d2p">En época seca la sal se parte en hexágonos. Trae lentes oscuros y protector, porque el reflejo es fuerte.</p></div>
-      <div><h3 data-t="d3">El suelo cambia de color</h3><p data-t="d3p">Del blanco al rosado y del rosado al violeta. Si ha llovido, el agua lo repite todo.</p></div>
-      <div><h3 data-t="d4">Estrellas de lado a lado</h3><p data-t="d4p">Lejos de las luces de la ciudad y a más de 3.600 metros, en una noche despejada y sin luna la Vía Láctea se ve a simple vista.</p></div>
-    </div>
-    <div class="reloj"><input type="range" id="hora" min="0" max="300" value="0" aria-label="Momento del día">
-      <div class="n" id="horas"><button class="on" data-t="r1">Amanecer</button><button data-t="r2">Mediodía</button><button data-t="r3">Atardecer</button><button data-t="r4">Noche</button></div></div>
-  </div>
-</section>
-
-<section id="dormir">
-  <div class="b" style="padding-bottom:clamp(36px,5vw,64px)"><div class="c cab sube">
-    <h2 data-t="s1">Paga solo las camas que usas</h2>
-    <p data-t="s2">Cada habitación tiene tres camas. Ven solo, en pareja o llénala con tu familia. Toca las camas de la foto y mira el precio.</p>
-  </div></div>
-  <div class="pieza"><img id="pfoto" src="img/habitacion.webp" alt="Habitación con paredes de bloques de sal y tres camas" loading="lazy">
+<section id="habitaciones">
+  <div class="b cab c2 sube"><h2 data-t="r1">Tres camas entre muros de sal</h2><p data-t="r2">Ven solo, en pareja o llena la habitación con tu familia. Toca las camas de la foto y mira el precio.</p></div>
+  <div class="pieza"><div class="pf"><img src="img/habitacion.webp" srcset="img/habitacion-800.webp 800w, img/habitacion.webp 1672w" sizes="100vw" width="1672" height="941" alt="Habitación de tres camas" data-a="i_habitacion" decoding="async" loading="lazy">
     <button class="cama" style="left:11%;top:62%"></button><button class="cama" style="left:62%;top:55%"></button><button class="cama" style="left:88%;top:80%"></button></div>
-  <div class="b" style="padding-top:0"><div class="c">
-    <div class="cuenta"><div aria-live="polite"><b id="ctitulo">2 camas, 160 Bs</b><span data-t="s3">Por noche. Habitación completa, tres camas:</span> <span><span data-p="pieza">240</span> Bs</span></div><a class="btn" href="#reservar" data-t="s4">Reservar estas camas</a></div>
-    <div class="otras"><img src="img/habitacion-2.webp" alt="Otra habitación de tres camas con techo de madera" loading="lazy"><img src="img/habitacion-3.webp" alt="Habitación de tres camas vista desde la puerta" loading="lazy"></div>
-    <ul class="serv">
-      <li><svg viewBox="0 0 32 32"><path d="M10 4v6M16 3v7M22 4v6M6 15h20M8 15l2 13h12l2-13"/></svg><div><strong data-t="v1">Agua caliente</strong><span data-t="v1p">Para quitarse la sal al final del día.</span></div></li>
-      <li><svg viewBox="0 0 32 32"><path d="M6 8v18M11 8v18M16 8v18M21 8v18M26 8v18M4 12h24M4 22h24"/></svg><div><strong data-t="v2">Calefacción</strong><span data-t="v2p">Las noches del altiplano son frías todo el año.</span></div></li>
-      <li><svg viewBox="0 0 32 32"><path d="M4 13a17 17 0 0 1 24 0M8 18a11 11 0 0 1 16 0M12 22.500a5.500 5.500 0 0 1 8 0M16 27h.01"/></svg><div><strong data-t="v3">WiFi de alta velocidad</strong><span data-t="v3p">Para mandar tus fotos la misma noche.</span></div></li>
-      <li><svg viewBox="0 0 32 32"><path d="M12 26h8M13 29h6M11 22c0-3-4-5-4-10a9 9 0 0 1 18 0c0 5-4 7-4 10z"/></svg><div><strong data-t="v4">Luz eléctrica</strong><span data-t="v4p">Carga cámara, celular y baterías.</span></div></li>
-      <li><svg viewBox="0 0 32 32"><path d="M4 17h24v3a7 7 0 0 1-7 7H11a7 7 0 0 1-7-7zM8 17V7a3 3 0 0 1 6 0M11 10h6"/></svg><div><strong data-t="v5">Tres baños compartidos</strong><span data-t="v5p">No hay baño privado dentro de la habitación.</span></div></li>
-      <li><svg viewBox="0 0 32 32"><path d="M9 4v24M6 4v7a3 3 0 0 0 6 0V4M23 28V4c-4 2-5 7-5 12h5"/></svg><div><strong data-t="v6">Comida en el hotel</strong><span data-t="v6p">Desayuno, almuerzo y cena, si los pides.</span></div></li>
-    </ul>
-  </div></div>
+    <div class="cta" aria-live="polite"><b id="ctitulo"></b> <a href="#reservar" data-t="r4">Reservar estas camas</a></div></div>
+  <div class="b"><div class="c tipos">
+    <div class="tt"><div class="cabt"><h3 data-t="r5">Habitación triple</h3><div class="mon" role="group" aria-label="Bs / US$"><button data-mo="Bs" aria-pressed="true">Bs</button><button data-mo="US$" aria-pressed="false">US$</button></div></div><p data-t="r6">Hasta 3 personas, en tres camas individuales con base de sal.</p>
+      <ul class="serv"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 4v6M16 3v7M22 4v6M6 15h20M8 15l2 13h12l2-13"/></svg><span data-t="v1">Agua caliente</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8v18M11 8v18M16 8v18M21 8v18M26 8v18M4 12h24M4 22h24"/></svg><span data-t="v2">Calefacción</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13a17 17 0 0 1 24 0M8 18a11 11 0 0 1 16 0M12 22.500a5.500 5.500 0 0 1 8 0M16 27h.01"/></svg><span data-t="v3">WiFi de alta velocidad</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 26h8M13 29h6M11 22c0-3-4-5-4-10a9 9 0 0 1 18 0c0 5-4 7-4 10z"/></svg><span data-t="v4">Luz eléctrica</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 17h24v3a7 7 0 0 1-7 7H11a7 7 0 0 1-7-7zM8 17V7a3 3 0 0 1 6 0M11 10h6"/></svg><span data-t="v5">Baño compartido</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4v24M6 4v7a3 3 0 0 0 6 0V4M23 28V4c-4 2-5 7-5 12h5"/></svg><span data-t="v6">Comidas a pedido</span></li></ul></div>
+    <div class="op">
+      <article><div><h3 data-t="t1">Cama en habitación triple</h3><p data-t="t1p">Pagas solo la cama que usas. Te decimos por WhatsApp si la habitación será compartida.</p></div><div class="pr"><b data-p="precioCama"></b><span data-t="r3">por noche</span><button class="btn l" data-ha="cama" data-t="reservar">Reservar</button></div></article>
+      <article><div><h3 data-t="t2">Habitación triple completa</h3><p data-t="t2p">Las tres camas son para ti y tu grupo, aunque sean menos de tres.</p></div><div class="pr"><b data-p="precioHabitacion"></b><span data-t="r3">por noche</span><button class="btn l" data-ha="pieza" data-t="reservar">Reservar</button></div></article>
+      <div class="otras"><img src="img/habitacion-2.webp" srcset="img/habitacion-2-800.webp 800w, img/habitacion-2.webp 1100w" sizes="(max-width:900px) 50vw, 30vw" width="1100" height="619" alt="Techo de madera y luz de la mañana" data-a="i_habitacion2" decoding="async" loading="lazy"><img src="img/habitacion-3.webp" srcset="img/habitacion-3-800.webp 800w, img/habitacion-3.webp 1100w" sizes="(max-width:900px) 50vw, 30vw" width="1100" height="619" alt="La habitación desde la puerta" data-a="i_habitacion3" decoding="async" loading="lazy"></div>
+    </div></div></div>
 </section>
 
-<img class="comedor" src="img/comedor.webp" alt="Mesas de bloque de sal con manteles andinos en el comedor" loading="lazy">
-<section class="b rosa" id="comer"><div class="c">
-  <div class="cab sube"><h2 data-t="f1">Desayuno, almuerzo y cena sin salir del hotel</h2><p data-t="f2">Elige las comidas que quieras y se suman a tu reserva. Avísanos si alguien es vegetariano o tiene alergias.</p></div>
-  <div class="platos" id="platos">
-    <button class="plato" data-m="des" aria-pressed="false"><svg viewBox="0 0 220 150" aria-hidden="true"><ellipse cx="110" cy="126" rx="92" ry="14" fill="#f3b9a6"/><path d="M58 62h86v34a34 30 0 0 1-34 30H92a34 30 0 0 1-34-30z" fill="#b81f45"/><path d="M58 76h86v10H58z" fill="#f3b04b"/><path d="M144 72h12a14 14 0 0 1 0 28h-14" fill="none" stroke="#b81f45" stroke-width="9"/><ellipse cx="101" cy="62" rx="43" ry="9" fill="#6d3420"/><path d="M86 44q-9-11 0-21t0-19M112 44q-9-11 0-21t0-19" fill="none" stroke="#d99a86" stroke-width="5" stroke-linecap="round"/></svg><h3 data-t="m1">Desayuno</h3><p data-t="m1p">Para salir temprano al volcán o al salar.</p><span class="pie"><b><span data-p="des">80</span> Bs</b><i></i></span></button>
-    <button class="plato" data-m="alm" aria-pressed="false"><svg viewBox="0 0 220 150" aria-hidden="true"><ellipse cx="110" cy="96" rx="96" ry="42" fill="#f3b9a6"/><ellipse cx="110" cy="88" rx="96" ry="42" fill="#e6edec"/><ellipse cx="110" cy="86" rx="68" ry="28" fill="#fff"/><path d="M66 86q12-32 44-28 40-8 46 26-14 22-46 22-34 0-44-20z" fill="#e8c274"/><path d="M96 74q18-20 42-4 12 12-4 20-26 8-38-16z" fill="#8a4630"/><path d="M70 84q8-14 22-8-2 16-22 8z" fill="#4f7b3f"/></svg><h3 data-t="m2">Almuerzo</h3><p data-t="m2p">Al volver del mirador, antes de seguir viaje.</p><span class="pie"><b><span data-p="alm">80</span> Bs</b><i></i></span></button>
-    <button class="plato" data-m="cen" aria-pressed="false"><svg viewBox="0 0 220 150" aria-hidden="true"><ellipse cx="110" cy="130" rx="84" ry="12" fill="#f3b9a6"/><path d="M28 70h164q-4 58-60 62H88q-56-4-60-62z" fill="#1d6b72"/><path d="M34 90h152l-4 11H38z" fill="#f3b04b"/><ellipse cx="110" cy="70" rx="82" ry="17" fill="#d98b45"/><circle cx="82" cy="69" r="8" fill="#f7dc9c"/><circle cx="118" cy="74" r="7" fill="#b81f45"/><circle cx="142" cy="66" r="8" fill="#f7dc9c"/><path d="M90 40q-9-9 0-18t0-16M126 40q-9-9 0-18t0-16" fill="none" stroke="#d99a86" stroke-width="5" stroke-linecap="round"/></svg><h3 data-t="m3">Cena</h3><p data-t="m3p">Algo caliente antes de salir a ver las estrellas.</p><span class="pie"><b><span data-p="cen">80</span> Bs</b><i></i></span></button>
-  </div>
-  <p class="nota"><span data-t="f3">Cama y las tres comidas:</span> <b><span data-p="todo">320</span> Bs</b> <span data-t="f4">por persona y por día.</span></p>
-</div></section>
+<section class="mesa"><img src="img/comedor.webp" srcset="img/comedor-800.webp 800w, img/comedor.webp 1672w" sizes="(max-width:900px) 100vw, 60vw" width="1672" height="941" alt="Mesas de sal con manteles andinos" data-a="i_comedor" decoding="async" loading="lazy">
+  <div class="tx"><h2 data-t="f1">La mesa está puesta</h2><p data-t="f2">Marca las comidas que quieras y se suman a tu reserva. Avísanos si alguien es vegetariano o tiene alergias.</p>
+    <label class="com"><input type="checkbox" data-c="desayuno"><span><strong data-t="m1">Desayuno</strong><small data-t="m1p">Para salir temprano al volcán o al salar.</small></span><b data-p="desayuno"></b></label><label class="com"><input type="checkbox" data-c="almuerzo"><span><strong data-t="m2">Almuerzo</strong><small data-t="m2p">Al volver del mirador, antes de seguir viaje.</small></span><b data-p="almuerzo"></b></label><label class="com"><input type="checkbox" data-c="cena"><span><strong data-t="m3">Cena</strong><small data-t="m3p">Algo caliente antes de salir a ver las estrellas.</small></span><b data-p="cena"></b></label><small class="pp" data-t="porper">por persona</small></div>
+</section>
 
-<section class="tun oscuro" id="explorar">
+<section id="experiencias"><div class="b cab c2 sube"><h2 data-t="e0">Hay mucho más por descubrir después del Salar</h2><p data-t="e00">Son atractivos de la zona, no actividades del alojamiento. Escríbenos y te decimos qué se puede coordinar en tus fechas.</p></div>
+<div class="esc osc" id="esc"><img src="img/mediodia.webp" srcset="img/mediodia-800.webp 800w, img/mediodia.webp 1000w" sizes="100vw" width="1000" height="668" alt="" decoding="async" class="on" loading="lazy"><img src="img/portada.webp" srcset="img/portada-800.webp 800w, img/portada.webp 1600w" sizes="100vw" width="1600" height="1068" alt="" decoding="async" loading="lazy"><img src="img/tarde.webp" srcset="img/tarde-800.webp 800w, img/tarde.webp 1672w" sizes="100vw" width="1672" height="941" alt="" decoding="async" loading="lazy"><img src="img/noche.webp" srcset="img/noche-800.webp 800w, img/noche.webp 1170w" sizes="100vw" width="1170" height="791" alt="" decoding="async" loading="lazy"><img src="img/calle.webp" srcset="img/calle-800.webp 800w, img/calle.webp 1100w" sizes="100vw" width="1100" height="619" alt="" decoding="async" loading="lazy"><img src="img/arcos.webp" srcset="img/arcos-800.webp 800w, img/arcos.webp 1672w" sizes="100vw" width="1672" height="941" alt="" decoding="async" loading="lazy">
+  <div class="tabs scroll" role="tablist"><button role="tab" id="t-x1" aria-controls="d-x1" aria-selected="true" tabindex="0" data-t="x1">Salar de Uyuni</button><button role="tab" id="t-x2" aria-controls="d-x2" aria-selected="false" tabindex="-1" data-t="x2">Efecto espejo</button><button role="tab" id="t-x3" aria-controls="d-x3" aria-selected="false" tabindex="-1" data-t="x3">Atardeceres</button><button role="tab" id="t-x4" aria-controls="d-x4" aria-selected="false" tabindex="-1" data-t="x4">Cielo estrellado</button><button role="tab" id="t-x5" aria-controls="d-x5" aria-selected="false" tabindex="-1" data-t="x5">Naturaleza</button><button role="tab" id="t-x6" aria-controls="d-x6" aria-selected="false" tabindex="-1" data-t="x6">Cultura y patrimonio</button></div>
+  <div class="mom"><div role="tabpanel" id="d-x1" aria-labelledby="t-x1" class="on"><p class="gr" data-t="x1p">Blanco hasta donde alcanza la vista. En época seca la sal se parte en hexágonos que crujen bajo los pies.</p><p data-t="x1i">Trae lentes oscuros y protector solar.</p><a class="btn wa-e" data-e="x1" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div><div role="tabpanel" id="d-x2" aria-labelledby="t-x2"><p class="gr" data-t="x2p">Una capa fina de agua, y el cielo queda también debajo de ti.</p><p data-t="x2i">Suele verse de diciembre a abril. Depende de la lluvia y nadie puede prometerlo.</p><a class="btn wa-e" data-e="x2" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div><div role="tabpanel" id="d-x3" aria-labelledby="t-x3"><p class="gr" data-t="x3p">Del blanco al rosado y del rosado al violeta. El pueblo se queda callado y el salar cambia de color.</p><p data-t="x3i">Lleva abrigo: la temperatura baja apenas se va el sol.</p><a class="btn wa-e" data-e="x3" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div><div role="tabpanel" id="d-x4" aria-labelledby="t-x4"><p class="gr" data-t="x4p">Lejos de las luces de la ciudad y a más de 3.600 metros, la Vía Láctea se ve a simple vista.</p><p data-t="x4i">Mejor en noches despejadas y sin luna.</p><a class="btn wa-e" data-e="x4" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div><div role="tabpanel" id="d-x5" aria-labelledby="t-x5"><p class="gr" data-t="x5p">Llamas en las calles y, junto a la sal, un bofedal donde se posan los flamencos.</p><p data-t="x5i">Míralos de lejos y en silencio. No uses dron cerca de las aves.</p><a class="btn wa-e" data-e="x5" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div><div role="tabpanel" id="d-x6" aria-labelledby="t-x6"><p class="gr" data-t="x6p">Muros de arcos, casas de piedra y una plaza con cactus gigantes. Más arriba, una cueva guarda momias de unos 500 años.</p><p data-t="x6i">Pide permiso antes de fotografiar a las personas.</p><a class="btn wa-e" data-e="x6" target="_blank" rel="noopener" data-t="coord">Consultar para mis fechas</a></div></div></div>
+</section>
+
+<section class="tun" id="tunupa">
   <svg id="monte" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <defs><linearGradient id="c1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5d87ab"/><stop offset=".45" stop-color="#f3b9a6"/><stop offset=".7" stop-color="#fbe1d9"/></linearGradient><linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a85a43"/><stop offset="1" stop-color="#6b3440"/></linearGradient><linearGradient id="c3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e2ecee"/></linearGradient></defs>
-    <rect width="1200" height="760" fill="url(#c1)"/>
-    <circle cx="905" cy="150" r="46" fill="#fff3e2"/>
-    <path d="M0 470Q140 400 260 430T520 410 900 420t300 20v200H0z" fill="#d6958c"/>
+    <defs><linearGradient id="c1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#287e83"/><stop offset=".5" stop-color="#e3c69c"/><stop offset=".75" stop-color="#f3e3c8"/></linearGradient><linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a85f40"/><stop offset="1" stop-color="#6b3b30"/></linearGradient><linearGradient id="c3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6ebe6"/></linearGradient></defs>
+    <rect width="1200" height="760" fill="url(#c1)"/><circle cx="905" cy="150" r="46" fill="#fbf3e2"/>
+    <path d="M0 470Q140 400 260 430T520 410 900 420t300 20v200H0z" fill="#c99d78"/>
     <path d="M-20 610Q160 520 290 410 390 320 450 236q26-34 52-30 20 4 34-22 18-34 46-38 24-2 40 26 16 24 40 22 30 0 52 40 70 118 180 210 130 100 330 166v80H-20z" fill="url(#c2)"/>
-    <path d="M622 172q16 24 40 22 30 0 52 40 70 118 180 210 130 100 330 166H760q-30-120-84-190-60-80-54-248z" fill="#4f2738"/>
-    <path d="M502 206q20 4 34-22 18-34 46-38 24-2 40 26 16 24 40 22-12 62-36 104-26 44-70 46-46-20-54-138z" fill="#e2a15c"/>
-    <path d="M508 246q36 24 70 8t72 6q-10 26-24 48-52-20-110-10-6-24-8-52z" fill="#c4523e"/><path d="M520 306q52-10 102 6-28 34-66 32-24-8-36-38z" fill="#f6dfc0"/>
+    <path d="M622 172q16 24 40 22 30 0 52 40 70 118 180 210 130 100 330 166H760q-30-120-84-190-60-80-54-248z" fill="#432a2a"/>
+    <path d="M502 206q20 4 34-22 18-34 46-38 24-2 40 26 16 24 40 22-12 62-36 104-26 44-70 46-46-20-54-138z" fill="#d9a85f"/>
+    <path d="M508 246q36 24 70 8t72 6q-10 26-24 48-52-20-110-10-6-24-8-52z" fill="#b9573a"/><path d="M520 306q52-10 102 6-28 34-66 32-24-8-36-38z" fill="#f3e3c8"/>
     <path d="M500 206q22 4 36-22 18-34 46-38 24-2 40 26 16 24 40 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85"/>
-    <path d="M250 520q120-44 230-22t250-10 210 34v70H200z" fill="#8d7a3c"/><path d="M236 548q130-36 250-20t250-8 230 30" fill="none" stroke="#b8963f" stroke-width="10"/><path d="M220 574q140-28 270-14t260-6 250 22" fill="none" stroke="#b81f45" stroke-width="9"/>
+    <path d="M250 520q120-44 230-22t250-10 210 34v70H200z" fill="#7d7340"/><path d="M236 548q130-36 250-20t250-8 230 30" fill="none" stroke="#c79a54" stroke-width="10"/><path d="M220 574q140-28 270-14t260-6 250 22" fill="none" stroke="#a85f40" stroke-width="9"/>
     <path d="M0 596q300-28 600-16t600-8v188H0z" fill="url(#c3)"/>
-    <g fill="none" stroke="#b9cdd1" stroke-width="2.500"><path d="M0 650l90-22 100 20 110-24 120 24 110-22 130 22 120-24 120 24 110-22 190 24M90 628l-30-26M190 648l-30 58M300 624l-20-26M420 648l-14 66M530 626l-6-28M660 648l10 68M780 624l18-28M900 648l34 62M1010 626l30-28M-20 720l180-14 116 22 130-14 134 18 130-16 140 18 124-22 266 20"/></g>
-    <g><path d="M452 556h34v-20l-17-13-17 13zM500 562h42v-24l-21-14-21 14zM556 558h32v-20l-16-12-16 12z" fill="#fff6ec"/><path d="M448 537l21-16 21 16zM495 539l26-17 26 17zM552 539l20-14 20 14z" fill="#b81f45"/><path d="M465 556v-10h8v10zM517 562v-12h9v12zM568 558v-10h8v10z" fill="#4f2738"/></g>
-    <g fill="none" stroke="#e2587a" stroke-width="4" stroke-linecap="round"><path d="M690 672v-26M700 672v-26M760 690v-26M770 690v-26M640 694v-24M648 694v-24"/></g><g fill="#ee7f97"><path d="M676 640q12-14 32-4 4 12-14 14-14 0-18-10zM746 658q12-14 32-4 4 12-14 14-14 0-18-10zM628 664q12-12 28-4 4 11-12 13-12 0-16-9z"/></g><path d="M680 640q-10-14 2-20t-6-14M750 658q-10-14 2-20t-6-14M632 664q-9-12 2-18t-6-12" fill="none" stroke="#ee7f97" stroke-width="4.500" stroke-linecap="round"/>
-    <path id="senda" d="M430 654C420 600 470 590 520 540S700 500 690 440 520 430 520 372 640 350 690 262 640 190 590 150" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"/>
-    <g id="pts"></g>
+    <g fill="none" stroke="#c0cbc6" stroke-width="2.500"><path d="M0 650l90-22 100 20 110-24 120 24 110-22 130 22 120-24 120 24 110-22 190 24M90 628l-30-26M190 648l-30 58M300 624l-20-26M420 648l-14 66M530 626l-6-28M660 648l10 68M780 624l18-28M900 648l34 62M1010 626l30-28M-20 720l180-14 116 22 130-14 134 18 130-16 140 18 124-22 266 20"/></g>
+    <path d="M452 556h34v-20l-17-13-17 13zM500 562h42v-24l-21-14-21 14zM556 558h32v-20l-16-12-16 12z" fill="#f8f7f2"/><path d="M448 537l21-16 21 16zM495 539l26-17 26 17zM552 539l20-14 20 14z" fill="#a85f40"/><path d="M465 556v-10h8v10zM517 562v-12h9v12zM568 558v-10h8v10z" fill="#432a2a"/>
+    <g fill="none" stroke="#d2716f" stroke-width="4" stroke-linecap="round"><path d="M690 672v-26M700 672v-26M760 690v-26M770 690v-26M640 694v-24M648 694v-24"/></g><path d="M676 640q12-14 32-4 4 12-14 14-14 0-18-10zM746 658q12-14 32-4 4 12-14 14-14 0-18-10zM628 664q12-12 28-4 4 11-12 13-12 0-16-9z" fill="#e59a94"/><path d="M680 640q-10-14 2-20t-6-14M750 658q-10-14 2-20t-6-14M632 664q-9-12 2-18t-6-12" fill="none" stroke="#e59a94" stroke-width="4.500" stroke-linecap="round"/>
+    <path d="M430 654C420 600 470 590 520 540S700 500 690 440 520 430 520 372 640 350 690 262 640 190 590 150" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"/>
+    <g class="pt" transform="translate(430 654)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g><g class="pt" transform="translate(520 540)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g><g class="pt" transform="translate(690 440)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g><g class="pt" transform="translate(520 372)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g><g class="pt" transform="translate(690 262)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g><g class="pt" transform="translate(590 150)"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g>
   </svg>
-  <div class="lado"><h2 data-t="e1">Sube al Tunupa a tu ritmo</h2><p data-t="e2">El sendero empieza en el pueblo. Puedes quedarte en la orilla mirando flamencos o caminar hasta el borde del cráter.</p><div id="paradas"></div></div>
+  <div class="lado osc"><h2 data-t="u1">Sube al Tunupa a tu ritmo</h2><p data-t="u2">El sendero empieza en el pueblo. Puedes quedarte en la orilla o caminar hasta el borde del cráter.</p><div><div class="pasos"><button aria-expanded="false"><span data-t="p1">Orilla del salar</span><i>3.650 m</i></button><div><p data-t="p1p">Flamencos y el bofedal de Coqueza, un humedal verde junto a la sal.</p></div></div><div class="pasos"><button aria-expanded="false"><span data-t="p2">Coqueza y el alojamiento</span><i></i></button><div><p data-t="p2p">La plaza y la oficina de visitantes, donde se paga la entrada al sendero.</p></div></div><div class="pasos"><button aria-expanded="false"><span data-t="p3">Cueva de las momias</span><i>30 Bs</i></button><div><p data-t="p3p">Momias de unos 500 años, con ropa y cerámica. La entrada cuesta alrededor de 30 Bs. Entra con respeto: es un cementerio.</p></div></div><div class="pasos"><button aria-expanded="false"><span data-t="p4">Primer mirador</span><i>2 h</i></button><div><p data-t="p4p">Unas dos horas a pie desde el pueblo. Desde arriba se entiende el tamaño del salar.</p></div></div><div class="pasos"><button aria-expanded="false"><span data-t="p5">Borde del cráter</span><i>4.800 m</i></button><div><p data-t="p5p">Rojos, amarillos y blancos dentro del volcán. Caminata exigente de día completo: ve con guía local y ya aclimatado.</p></div></div><div class="pasos"><button aria-expanded="false"><span data-t="p6">Cumbre</span><i>+5.300 m</i></button><div><p data-t="p6p">Solo para montañistas con equipo y experiencia.</p></div></div></div></div>
 </section>
 
-<section class="b" id="reservar"><div class="c">
-  <div class="cab sube"><h2 data-t="b1">Arma tu estadía</h2><p data-t="b2">Pon tus fechas y mira el total. Con un toque nos llega tu consulta por WhatsApp.</p></div>
-  <form class="res" id="form">
-    <div class="campos">
-      <div class="t"><label for="f-nombre" data-t="b3">Tu nombre</label><input type="text" id="f-nombre" autocomplete="name"></div>
-      <div class="t"><label for="f-fecha" data-t="b4">Día de llegada</label><input type="date" id="f-fecha" min="2027-01-01"></div>
-      <div><label id="ln" data-t="b5">Noches</label><div class="paso" role="group" aria-labelledby="ln"><button type="button" data-s="noches" data-d="-1" aria-label="−1">−</button><output id="o-noches">1</output><button type="button" data-s="noches" data-d="1" aria-label="+1">+</button></div></div>
-      <div><label id="lp" data-t="b6">Personas</label><div class="paso" role="group" aria-labelledby="lp"><button type="button" data-s="pers" data-d="-1" aria-label="−1">−</button><output id="o-pers">2</output><button type="button" data-s="pers" data-d="1" aria-label="+1">+</button></div></div>
-      <fieldset class="t"><legend data-t="b7">Comidas para cada noche de estadía</legend><div class="chk"><label><input type="checkbox" id="f-des" data-c="des"><span data-t="m1">Desayuno</span></label><label><input type="checkbox" id="f-alm" data-c="alm"><span data-t="m2">Almuerzo</span></label><label><input type="checkbox" id="f-cen" data-c="cen"><span data-t="m3">Cena</span></label></div></fieldset>
+<section class="paq b pend" id="paquetes"><div class="c"><div class="cab"><h2 data-t="k0">Viajes para quedarse</h2><p data-t="k00">Cinco ideas para combinar cama, paisaje y camino. Cuéntanos cuál te gusta y te enviamos la tarifa.</p></div><p class="aviso">Solo se ve en esta vista previa. Falta confirmar costos, cupos y operación.</p>
+  <ol><li><h3 data-t="k1">Escapada de Sal</h3><span class="du" data-t="k1d">1 noche</span><p data-t="k1p">Cama en la casa de sal, atardecer en la orilla y desayuno.</p><button class="btn l" data-k="k1" data-t="tarifa">Consultar tarifa</button></li><li><h3 data-t="k2">Coqueza Mágica</h3><span class="du" data-t="k2d">2 días, 1 noche</span><p data-t="k2p">El pueblo, la cueva de las momias y el primer mirador, sin apuro.</p><button class="btn l" data-k="k2" data-t="tarifa">Consultar tarifa</button></li><li><h3 data-t="k3">Aventura Tunupa</h3><span class="du" data-t="k3d">3 días, 2 noches</span><p data-t="k3p">Un día para acostumbrarse a la altura y otro para subir al cráter con guía local.</p><button class="btn l" data-k="k3" data-t="tarifa">Consultar tarifa</button></li><li><h3 data-t="k4">Salar y Estrellas</h3><span class="du" data-t="k4d">1 noche</span><p data-t="k4p">Atardecer, cena caliente y salida nocturna si el cielo está despejado.</p><button class="btn l" data-k="k4" data-t="tarifa">Consultar tarifa</button></li><li><h3 data-t="k5">Experiencia Bolivia</h3><span class="du" data-t="k5d">3 días, 2 noches</span><p data-t="k5p">Una noche en Posada Rossy, el tour por el salar y una noche en la casa de sal.</p><button class="btn l" data-k="k5" data-t="tarifa">Consultar tarifa</button></li></ol></div></section>
+
+<section class="gal b" id="galeria"><div class="c"><h2 data-t="g0">Mira antes de venir</h2>
+  <div class="fil scroll" role="group"><button data-g="ga" aria-pressed="true" data-t="ga">Todas</button><button data-g="g1" aria-pressed="false" data-t="g1">Alojamiento</button><button data-g="g2" aria-pressed="false" data-t="g2">Habitaciones</button><button data-g="g3" aria-pressed="false" data-t="g3">Coqueza</button><button data-g="g4" aria-pressed="false" data-t="g4">Tunupa</button><button data-g="g5" aria-pressed="false" data-t="g5">Salar y cielo</button></div>
+  <div class="mur" id="mur"><button data-g="g1" data-f="sala"><img src="img/sala.webp" srcset="img/sala-800.webp 800w, img/sala.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="Sala y recepción de bloques de sal" data-a="i_sala" decoding="async" loading="lazy"></button><button data-g="g4" data-f="portada"><img src="img/portada.webp" srcset="img/portada-800.webp 800w, img/portada.webp 1600w" sizes="(max-width:700px) 50vw, 33vw" width="1600" height="1068" alt="El Tunupa reflejado en el agua" data-a="i_portada" decoding="async" loading="lazy"></button><button data-g="g2" data-f="habitacion"><img src="img/habitacion.webp" srcset="img/habitacion-800.webp 800w, img/habitacion.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="Habitación de tres camas" data-a="i_habitacion" decoding="async" loading="lazy"></button><button data-g="g3" data-f="plaza"><img src="img/plaza.webp" srcset="img/plaza-800.webp 800w, img/plaza.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="1100" height="619" alt="La plaza y sus cactus gigantes" data-a="i_plaza" decoding="async" loading="lazy"></button><button data-g="g5" data-f="tarde"><img src="img/tarde.webp" srcset="img/tarde-800.webp 800w, img/tarde.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="Atardecer desde Coqueza" data-a="i_tarde" decoding="async" loading="lazy"></button><button data-g="g1" data-f="comedor"><img src="img/comedor.webp" srcset="img/comedor-800.webp 800w, img/comedor.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="Mesas de sal con manteles andinos" data-a="i_comedor" decoding="async" loading="lazy"></button><button data-g="g4" data-f="camino"><img src="img/camino.webp" srcset="img/camino-800.webp 800w, img/camino.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="La entrada a Coqueza, entre la sal" data-a="i_camino" decoding="async" loading="lazy"></button><button data-g="g2" data-f="habitacion-2"><img src="img/habitacion-2.webp" srcset="img/habitacion-2-800.webp 800w, img/habitacion-2.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="1100" height="619" alt="Techo de madera y luz de la mañana" data-a="i_habitacion2" decoding="async" loading="lazy"></button><button data-g="g5" data-f="noche"><img src="img/noche.webp" srcset="img/noche-800.webp 800w, img/noche.webp 1170w" sizes="(max-width:700px) 50vw, 33vw" width="1170" height="791" alt="La Vía Láctea sobre el salar" data-a="i_noche" decoding="async" loading="lazy"></button><button data-g="g4" data-f="pueblo"><img src="img/pueblo.webp" srcset="img/pueblo-800.webp 800w, img/pueblo.webp 930w" sizes="(max-width:700px) 50vw, 33vw" width="930" height="760" alt="Casas de piedra bajo el volcán" data-a="i_pueblo" decoding="async" loading="lazy"></button><button data-g="g3" data-f="arcos"><img src="img/arcos.webp" srcset="img/arcos-800.webp 800w, img/arcos.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="El muro de arcos al anochecer" data-a="i_arcos" decoding="async" loading="lazy"></button><button data-g="g5" data-f="mediodia"><img src="img/mediodia.webp" srcset="img/mediodia-800.webp 800w, img/mediodia.webp 1000w" sizes="(max-width:700px) 50vw, 33vw" width="1000" height="668" alt="Hexágonos de sal en época seca" data-a="i_mediodia" decoding="async" loading="lazy"></button><button data-g="g2" data-f="habitacion-3"><img src="img/habitacion-3.webp" srcset="img/habitacion-3-800.webp 800w, img/habitacion-3.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="1100" height="619" alt="La habitación desde la puerta" data-a="i_habitacion3" decoding="async" loading="lazy"></button><button data-g="g3" data-f="calle"><img src="img/calle.webp" srcset="img/calle-800.webp 800w, img/calle.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="1100" height="619" alt="Llamas en la calle del pueblo" data-a="i_calle" decoding="async" loading="lazy"></button><button data-g="g5" data-f="amanecer"><img src="img/amanecer.webp" srcset="img/amanecer-800.webp 800w, img/amanecer.webp 1170w" sizes="(max-width:700px) 50vw, 33vw" width="1170" height="776" alt="Nubes rosadas sobre el agua" data-a="i_amanecer" decoding="async" loading="lazy"></button><button data-g="g3" data-f="monumento"><img src="img/monumento.webp" srcset="img/monumento-800.webp 800w, img/monumento.webp 1672w" sizes="(max-width:700px) 50vw, 33vw" width="1672" height="941" alt="Monumento al Tunupa en la plaza" data-a="i_monumento" decoding="async" loading="lazy"></button><button data-g="g5" data-f="atardecer"><img src="img/atardecer.webp" srcset="img/atardecer-800.webp 800w, img/atardecer.webp 1600w" sizes="(max-width:700px) 50vw, 33vw" width="1600" height="1066" alt="La última luz en el salar" data-a="i_atardecer" decoding="async" loading="lazy"></button><button data-g="g1" data-f="corredor"><img src="img/corredor.webp" srcset="img/corredor-800.webp 800w, img/corredor.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="1100" height="619" alt="El corredor hacia los baños" data-a="i_corredor" decoding="async" loading="lazy"></button></div><p class="ch" data-t="gnota">Fotos del alojamiento y del pueblo con retoque digital.</p></div></section>
+
+<section class="b res" id="reservar"><div class="c"><div class="cab"><h2 data-t="b1">Arma tu estadía</h2><p data-t="b2">Elige fechas y mira el total. Con un toque nos llega tu consulta por WhatsApp, en tu idioma.</p></div>
+  <form id="form">
+    <div class="cam">
+      <label><span data-t="llegada">Llegada</span><input type="date" id="f-ll"></label><label><span data-t="salida">Salida</span><input type="date" id="f-sa"></label>
+      <div><span class="lb" id="l-ad" data-t="adultos">Adultos</span><div class="paso" role="group" aria-labelledby="l-ad"><button type="button" data-s="ad" data-d="-1" aria-label="−1">−</button><output id="o-ad">0</output><button type="button" data-s="ad" data-d="1" aria-label="+1">+</button></div></div><div><span class="lb" id="l-ni" data-t="ninos">Niños</span><div class="paso" role="group" aria-labelledby="l-ni"><button type="button" data-s="ni" data-d="-1" aria-label="−1">−</button><output id="o-ni">0</output><button type="button" data-s="ni" data-d="1" aria-label="+1">+</button></div></div>
+      <label class="t" id="c-ed" hidden><span data-t="edades">Edades de los niños</span><input type="text" id="f-ed" placeholder="4, 9"></label>
+      <fieldset class="t"><legend data-t="b3">Alojamiento</legend><div class="chk"><label><input type="radio" name="ha" value="cama"><span data-t="t1">Cama en habitación triple</span></label><label><input type="radio" name="ha" value="pieza"><span data-t="t2">Habitación triple completa</span></label></div></fieldset>
+      <fieldset class="t"><legend data-t="b4">Comidas para cada noche</legend><div class="chk"><label><input type="checkbox" data-c="desayuno"><span data-t="m1">Desayuno</span></label><label><input type="checkbox" data-c="almuerzo"><span data-t="m2">Almuerzo</span></label><label><input type="checkbox" data-c="cena"><span data-t="m3">Cena</span></label></div></fieldset>
+      <label class="t"><span data-t="b5">Experiencia que te interesa</span><select id="f-ex"><option value="" data-t="b6">Solo alojamiento</option><option value="g4" data-t="g4">Tunupa</option><option value="x2" data-t="x2">Efecto espejo</option><option value="x4" data-t="x4">Cielo estrellado</option><option value="x6" data-t="x6">Cultura y patrimonio</option></select></label>
+      <label><span data-t="b7">Tu nombre</span><input type="text" id="f-no" autocomplete="name"></label><label><span data-t="b8">Nacionalidad</span><input type="text" id="f-na" autocomplete="country-name"></label>
     </div>
-    <div class="tot"><h3 data-t="b8">Tu cuenta</h3><dl id="lineas"></dl><div class="g" aria-live="polite"><b id="total"></b><span id="usd"></span></div>
-      <a class="btn" id="enviar" target="_blank" rel="noopener" data-t="b9">Consultar por WhatsApp</a>
-      <p data-t="b10">Todavía no es una reserva: queda lista cuando te confirmamos las camas por WhatsApp.</p></div>
-  </form>
-</div></section>
+    <div class="tot osc"><div class="cabt"><h3 data-t="b9">Tu estimado</h3><div class="mon" role="group" aria-label="Bs / US$"><button type="button" data-mo="Bs" aria-pressed="true">Bs</button><button type="button" data-mo="US$" aria-pressed="false">US$</button></div></div>
+      <dl id="lin"></dl><b id="total" aria-live="polite"></b><a class="btn" id="enviar" target="_blank" rel="noopener" data-t="b10">Reservar por WhatsApp</a><p data-t="b11">Tu reserva queda lista cuando te confirmamos las camas por WhatsApp. La tarifa de niños también se confirma ahí.</p></div>
+  </form></div></section>
 
-<section class="lleg" id="llegar">
-  <img src="img/camino.webp" alt="Camino de entrada a Coquesa entre la sal, con el volcán Tunupa al fondo" loading="lazy">
-  <div><h2 data-t="l1">Al otro lado del salar</h2>
-    <ol><li><strong data-t="l2">Llega primero a Uyuni</strong><span data-t="l2p">Descansa allí una noche si vienes de tierras bajas. La altura se siente.</span></li>
-      <li><strong data-t="l3">Cruza en 4x4</strong><span data-t="l3p">Son unos 120 km por el salar, con tour o con transporte privado.</span></li>
-      <li><strong data-t="l4">Busca la plaza de Coquesa</strong><span data-t="l4p">El hotel está junto a la plaza principal, al pie del volcán.</span></li></ol>
-    <p class="av" data-t="l5">Entre diciembre y abril el agua puede cerrar el cruce directo. Escríbenos antes de salir y te contamos cómo está el camino.</p>
-    <div class="acc"><a class="btn" href="https://maps.app.goo.gl/BN9eZq9zYUNmyUjU9" target="_blank" rel="noopener" data-t="l6">Abrir en Google Maps</a><a class="btn l" href="https://rossyuyuni.com/tours" target="_blank" rel="noopener" data-t="l7">Ver tours desde Uyuni</a></div>
-    <small>-19.901436, -67.626162</small></div>
-</section>
+<section class="conf osc b"><div class="c"><h2 data-t="z1">Reserva con las cosas claras</h2><div class="tres"><div><h3 data-t="z2">Hablas con nosotros</h3><p data-t="z2p">Sin intermediarios. Respondemos por WhatsApp antes de que viajes.</p></div><div><h3 data-t="z3">Los precios están a la vista</h3><p data-t="z3p">Cama y comidas por separado. Pagas lo que eliges.</p></div><div><h3 data-t="z4">Lo decimos antes</h3><p data-t="z4p">Los baños son compartidos, las noches son frías y con lluvia el camino puede cerrarse.</p></div></div></div></section>
 
-<section class="b"><div class="c faq"><h2 data-t="q0">Antes de venir</h2><div>
-  <details open><summary data-t="q1">¿Qué ropa llevo?</summary><p data-t="q1p">Abrigo grueso, gorro y guantes para la noche; lentes oscuros, sombrero y protector solar para el día. En época de lluvias, botas de goma.</p></details>
-  <details><summary data-t="q2">¿Me afectará la altura?</summary><p data-t="q2p">El salar está a unos 3.650 metros. El primer día camina despacio, toma agua y evita el alcohol. Si tienes problemas del corazón o de los pulmones, o estás embarazada, consulta antes con tu médico.</p></details>
-  <details><summary data-t="q3">¿Cuándo se ve el efecto espejo?</summary><p data-t="q3p">Suele verse en época de lluvias, más o menos de diciembre a abril. Depende del clima, así que nadie puede prometerlo.</p></details>
-  <details><summary data-t="q4">¿Puedo reservar una sola cama?</summary><p data-t="q4p">Sí, el precio es por cama. Escríbenos y te decimos cómo quedaría tu habitación en esa fecha.</p></details>
-  <details><summary data-t="q5">¿Necesito guía para subir al volcán?</summary><p data-t="q5p">Para el mirador basta con ir temprano, con agua y abrigo. Para el borde del cráter ve con un guía local y ya acostumbrado a la altura.</p></details>
-</div></div></section>
+<section class="lleg" id="llegar"><figure class="par"><img src="img/camino.webp" srcset="img/camino-800.webp 800w, img/camino.webp 1672w" sizes="(max-width:900px) 100vw, 50vw" width="1672" height="941" alt="La entrada a Coqueza, entre la sal" data-a="i_camino" decoding="async" loading="lazy"></figure>
+  <div><h2 data-t="l1">El camino también es parte de la aventura</h2><dl><div><dt data-t="l2">Desde Uyuni</dt><dd data-t="l2p">Unos 120 km cruzando el salar en 4x4, con tour o transporte privado.</dd></div><div><dt data-t="l3">En vehículo propio</dt><dd data-t="l3p">Pregúntanos la ruta antes de entrar al salar. No cruces solo, de noche ni con agua.</dd></div><div><dt data-t="l4">En temporada de lluvias</dt><dd data-t="l4p">Entre diciembre y abril el agua puede cerrar el cruce directo. Escríbenos el día antes de salir.</dd></div></dl>
+    <div class="acc"><a class="btn" href="https://maps.app.goo.gl/BN9eZq9zYUNmyUjU9" target="_blank" rel="noopener" data-t="l6">Abrir en Google Maps</a><a class="btn l" id="wa-t" target="_blank" rel="noopener" data-t="l7">Consultar transporte</a></div><p class="ch"><span data-t="l5">Junto a la plaza de Coqueza</span> · -19.901436, -67.626162</p></div></section>
+<div id="mapa"></div>
+
+<section class="b casas"><div class="c"><h2 data-t="w1">Un viaje, tres formas de vivirlo</h2><div class="tres">
+  <a href="#habitaciones"><img src="img/habitacion.webp" srcset="img/habitacion-800.webp 800w, img/habitacion.webp 1672w" sizes="(max-width:800px) 100vw, 33vw" width="1672" height="941" alt="Habitación de tres camas" data-a="i_habitacion" decoding="async" loading="lazy"><h3>Coqueza Salt Lodge</h3><p data-t="w2">Hospedaje de sal en Coqueza. Naturaleza y calma.</p></a>
+  <a href="https://rossyuyuni.com" target="_blank" rel="noopener"><img src="img/posada.webp" width="896" height="1195" alt="Fachada de Posada Rossy en Uyuni" data-a="i_posada" decoding="async" loading="lazy"><h3>Posada Rossy</h3><p data-t="w3">Hospedaje económico y familiar en la ciudad de Uyuni.</p></a>
+  <a href="https://rossyuyuni.com/tours" target="_blank" rel="noopener"><img src="img/tours.webp" srcset="img/tours-800.webp 800w, img/tours.webp 1200w" sizes="(max-width:800px) 100vw, 33vw" width="1200" height="900" alt="Vehículo 4x4 en el salar" data-a="i_tours" decoding="async" loading="lazy"><h3>Rossy Uyuni Tours</h3><p data-t="w4">Excursiones al salar, las lagunas y las estrellas.</p></a></div><p class="ch" data-t="w5">Cada uno tiene sus propios precios y condiciones.</p></div></section>
+
+<section class="b faq"><div class="c"><h2 data-t="q0">Preguntas antes de viajar</h2><div><details open><summary data-t="q1">¿Dónde está Coqueza Salt Lodge?</summary><p data-t="a1">Junto a la plaza principal de Coqueza (también escrito Coquesa), al pie del volcán Tunupa, en la orilla norte del Salar de Uyuni.</p></details><details><summary data-t="q2">¿Las habitaciones tienen baño privado?</summary><p data-t="a2">No. Hay tres baños compartidos para las diez habitaciones, con agua caliente.</p></details><details><summary data-t="q3">¿El desayuno está incluido?</summary><p data-t="a3">No, se paga aparte, igual que el almuerzo y la cena. Los agregas al reservar.</p></details><details><summary data-t="q4">¿Hay internet?</summary><p data-t="a4">Sí, WiFi de alta velocidad.</p></details><details><summary data-t="q5">¿Qué ropa debo llevar?</summary><p data-t="a5">Abrigo grueso, gorro y guantes para la noche; lentes oscuros, sombrero y protector solar para el día. En época de lluvias, botas de goma.</p></details><details><summary data-t="q6">¿Cuál es la mejor temporada?</summary><p data-t="a6">De mayo a noviembre el salar está seco y se cruza mejor. De diciembre a abril puede verse el efecto espejo, pero el agua a veces cierra el camino.</p></details><details><summary data-t="q7">¿Me afectará la altura?</summary><p data-t="a7">El salar está a unos 3.650 metros. El primer día camina despacio, toma agua y evita el alcohol. Si tienes problemas del corazón o de los pulmones, o estás embarazada, consulta antes con tu médico.</p></details><details><summary data-t="q8">¿Se puede visitar el volcán Tunupa?</summary><p data-t="a8">Sí. El primer mirador queda a unas dos horas a pie. Para el borde del cráter ve con un guía local.</p></details><details><summary data-t="q9">¿Cómo funcionan las reservas?</summary><p data-t="a9">Eliges fechas y camas, nos envías el mensaje por WhatsApp y te confirmamos si hay lugar. Sin esa confirmación todavía no hay reserva.</p></details><details><summary data-t="q10">¿Reciben grupos y agencias?</summary><p data-t="a10">Sí, hasta 30 personas. Escríbenos desde la página para agencias.</p></details><details class="pend"><summary data-t="q11">¿Hay estacionamiento?</summary><p data-t="apend">Escríbenos por WhatsApp y te lo confirmamos antes de reservar.</p><p class="aviso">Pendiente: Jaime debe confirmar esta respuesta.</p></details><details class="pend"><summary data-t="q12">¿Aceptan dólares, tarjeta o Pix?</summary><p data-t="apend">Escríbenos por WhatsApp y te lo confirmamos antes de reservar.</p><p class="aviso">Pendiente: Jaime debe confirmar esta respuesta.</p></details><details class="pend"><summary data-t="q13">¿Cuál es la política de cancelación?</summary><p data-t="apend">Escríbenos por WhatsApp y te lo confirmamos antes de reservar.</p><p class="aviso">Pendiente: Jaime debe confirmar esta respuesta.</p></details><details class="pend"><summary data-t="q14">¿Cómo llego desde Colchani?</summary><p data-t="apend">Escríbenos por WhatsApp y te lo confirmamos antes de reservar.</p><p class="aviso">Pendiente: Jaime debe confirmar esta respuesta.</p></details></div></div></section>
+
+<section class="fin osc"><img src="img/tarde.webp" srcset="img/tarde-800.webp 800w, img/tarde.webp 1672w" sizes="100vw" width="1672" height="941" alt="Atardecer desde Coqueza" data-a="i_tarde" decoding="async" loading="lazy"><div class="b"><div class="c"><h2 data-t="y1">Algunos lugares se visitan. Otros se quedan contigo para siempre.</h2><p data-t="y2">Te esperamos en Coqueza para compartir contigo la tranquilidad, la cultura y la belleza del altiplano boliviano.</p><a class="btn" href="#reservar" data-t="y3">Quiero vivir esta experiencia</a></div></div></section>
 </main>
 
-<footer class="b oscuro"><img src="img/noche.webp" alt="" loading="lazy"><div class="c">
-  <h2 data-t="z1">Quédate a ver cómo se apaga el salar</h2>
-  <a class="btn wa-l" target="_blank" rel="noopener" data-t="z2">Escribir por WhatsApp</a>
-  <div class="fin"><span><span data-n>Coquesa Salt Lodge</span>, Coqueza, Potosí, Bolivia</span><span id="tel">+591 74256578</span><a href="https://rossyuyuni.com" target="_blank" rel="noopener" data-t="z3">Posada Rossy, nuestro hospedaje en Uyuni</a></div>
-</div></footer>
+<main class="agen" id="agencias">
+  <section class="agh osc"><img src="img/camino.webp" srcset="img/camino-800.webp 800w, img/camino.webp 1672w" sizes="100vw" width="1672" height="941" alt="La entrada a Coqueza, entre la sal" data-a="i_camino" decoding="async" loading="lazy"><div class="b"><div class="c"><h2 data-t="o1">Conectemos a más viajeros con Coqueza</h2><p data-t="o2">Una noche en una casa de sal cambia un itinerario por el salar. Trabajemos juntos para tus grupos y viajeros independientes.</p></div></div></section>
+  <section class="b"><div class="c agc"><div><dl class="fi"><div><dt data-t="o3">Capacidad</dt><dd data-t="o3p">30 personas en 10 habitaciones triples</dd></div><div><dt data-t="o4">Baños</dt><dd data-t="o4p">3 compartidos, con agua caliente</dd></div><div><dt data-t="o5">Comidas para grupos</dt><dd data-t="o5p">Desayuno, almuerzo y cena a pedido</dd></div><div><dt data-t="o6">Equipamiento</dt><dd data-t="o6p">Calefacción, luz eléctrica y WiFi</dd></div></dl><div class="otras"><img src="img/sala.webp" srcset="img/sala-800.webp 800w, img/sala.webp 1672w" sizes="40vw" width="1672" height="941" alt="Sala y recepción de bloques de sal" data-a="i_sala" decoding="async" loading="lazy"><img src="img/habitacion.webp" srcset="img/habitacion-800.webp 800w, img/habitacion.webp 1672w" sizes="40vw" width="1672" height="941" alt="Habitación de tres camas" data-a="i_habitacion" decoding="async" loading="lazy"></div></div>
+    <form id="fag"><h2 data-t="o7">Pide tu tarifa comercial</h2>
+      <label><span data-t="o8">Agencia</span><input type="text" id="g-ag" autocomplete="organization"></label><label><span data-t="o9">Persona de contacto</span><input type="text" id="g-no" autocomplete="name"></label>
+      <label><span data-t="o10">País</span><input type="text" id="g-pa" autocomplete="country-name"></label><label><span data-t="o11">Correo</span><input type="email" id="g-co" autocomplete="email"></label>
+      <label class="t"><span data-t="o12">Qué necesitas</span><select id="g-qu"><option value="o13" data-t="o13">Tarifa comercial</option><option value="o14" data-t="o14">Grupo con fecha</option><option value="o15" data-t="o15">Convenio</option></select></label>
+      <label class="t"><span data-t="o16">Mensaje</span><textarea id="g-me" rows="4"></textarea></label>
+      <a class="btn t" id="g-en" target="_blank" rel="noopener" data-t="o17">Enviar por WhatsApp</a><p class="ch t" data-t="o18">Las tarifas comerciales se envían en privado.</p></form></div>
+    <p class="c vol"><a href="#inicio" data-t="o19">Volver al alojamiento</a></p></section>
+</main>
+
+<footer class="osc"><div class="b"><div class="c"><div><strong>Coqueza Salt Lodge</strong><p data-t="lema">Donde el cielo y la sal se encuentran.</p></div><p>Coqueza, Potosí, Bolivia<br><span id="tel"></span></p><p><a href="#agencias" data-ag data-t="n6">Agencias</a><br><a href="#llegar" data-t="n5">Cómo llegar</a></p><p><a href="https://rossyuyuni.com" target="_blank" rel="noopener">Posada Rossy</a><br><a href="https://rossyuyuni.com/tours" target="_blank" rel="noopener">Rossy Uyuni Tours</a></p></div></div></footer>
 
 <a class="wa wa-l" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 27l1.700-5.400A11.500 11.500 0 1 1 11 25.600z"/><path d="M12 11.500c-1 3.500 5 9.500 8.500 8.500l1-2.200-3-1.600-1.300 1.200c-1.300-.6-2.200-1.500-2.800-2.800l1.200-1.300-1.600-3z" fill="currentColor" stroke-width="1"/></svg></a>
+<div class="abajo osc"><div><b data-p="precioCama"></b> <small data-t="r3">por noche</small></div><a class="wa-l" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="#reservar" data-t="reservar">Reservar</a></div>
 
-<button id="abrir" hidden>Personalizar</button>
-<aside id="panel" hidden aria-label="Personalizar la página">
-  <h3>Personalizar</h3><p>Los cambios se ven al momento, solo en tu pantalla.</p>
-  <label for="p-nombre">Nombre del hotel</label><input id="p-nombre">
-  <label for="p-wa">WhatsApp, con código de país</label><input id="p-wa" inputmode="numeric">
-  <div class="dos"><div><label for="p-cama">Cama, Bs</label><input id="p-cama" type="number" min="0"></div><div><label for="p-des">Desayuno, Bs</label><input id="p-des" type="number" min="0"></div><div><label for="p-alm">Almuerzo, Bs</label><input id="p-alm" type="number" min="0"></div><div><label for="p-cen">Cena, Bs</label><input id="p-cen" type="number" min="0"></div></div>
-  <div class="r"><span>Color de los botones</span><div class="op" data-o="color"></div></div>
-  <div class="r"><span>Letra de los títulos</span><div class="op" data-o="letra"></div></div>
-  <div class="r"><span>Foto de portada</span><div class="op" data-o="foto"></div></div>
-  <div class="fila"><button class="btn" id="p-copiar">Copiar cambios</button><button class="btn l" id="p-cerrar">Cerrar</button></div>
-  <button id="p-reset" style="min-height:44px;margin-top:8px;text-decoration:underline">Volver al diseño original</button>
-</aside>
-
-<script>
-{
-/* ====== DATOS DEL HOTEL: cambia aquí nombre, número y precios ====== */
-const BASE={nombre:"Coquesa Salt Lodge",wa:"59174256578",cama:80,des:80,alm:80,cen:80,color:"#b81f45",letra:"Marcellus",foto:"portada"};
-const DOLAR=10, HABS=10, CAMAS=3, APERTURA="2027-01-01";
-/* =================================================================== */
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const lee=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch{return{}}},guarda=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-const vista=!/(^|\.)rossyuyuni\.com$/.test(location.hostname);
-const H={...BASE,...(vista?lee("coquesa-diseno"):{})};
-const E={noches:1,pers:2,des:false,alm:false,cen:false,fecha:"",nombre:"",...lee("coquesa-reserva")};
-const calma=matchMedia("(prefers-reduced-motion:reduce)").matches;
-
-const T={es:{},
-en:{n1:"Sleep",n2:"Eat",n3:"Explore",n4:"Getting here",n5:"Book",
-h1:"A lodge with walls of salt at the foot of Tunupa volcano, on the north shore of the Uyuni Salt Flat. Don't just pass through: stay the night beside it.",h2:"Welcoming guests from 1 January 2027.",h3:"Plan my stay",h4:"See the rooms",
-i1:"Day tours drive back to Uyuni in the afternoon. You get to stay.",i2:"Sleep in Coquesa and you keep the silence, the stars and the first light on the volcano. Afterwards there is a warm bed, a hot shower and a table set for you, right by the village square.",
-c1:"rooms with three beds",c2:"guests at most",c3:"shared bathrooms with hot water",c4:"per bed, per night",
-d0:"A day beside the salt flat",g1:"Walls of salt, woven wool",g2:"The walls are built from blocks cut from the salt flat itself. The tables and bed bases are block too, and the handwoven cloths bring the colour.",g3:"Photos digitally retouched.",k1:"The front desk",k2:"The long table in the lounge",k3:"The corridor to the bathrooms",k4:"The square, steps away",k5:"Llamas in the village street",
-d1:"The volcano lights up first",d1p:"Light touches the summit of Tunupa and moves slowly down to the salt. Wrap up: it is the coldest hour, and the loveliest.",d2:"White as far as you can see",d2p:"In the dry season the salt cracks into hexagons. Bring sunglasses and sunscreen, the glare is strong.",d3:"The ground changes colour",d3p:"White turns to pink and pink to violet. If it has rained, the water repeats it all.",d4:"Stars from edge to edge",d4p:"Far from city lights and above 3,600 metres, on a clear moonless night you can see the Milky Way with the naked eye.",
-r1:"Sunrise",r2:"Midday",r3:"Sunset",r4:"Night",
-s1:"Pay only for the beds you use",s2:"Every room has three beds. Come alone, as a couple, or fill it with your family. Tap the beds in the photo to see the price.",s3:"Per night. Whole room, three beds:",s4:"Book these beds",
-v1:"Hot water",v1p:"To wash the salt off at the end of the day.",v2:"Heating",v2p:"Nights on the high plateau are cold all year.",v3:"High-speed WiFi",v3p:"Send your photos the same night.",v4:"Electricity",v4p:"Charge your camera, phone and batteries.",v5:"Three shared bathrooms",v5p:"Rooms do not have a private bathroom.",v6:"Meals at the lodge",v6p:"Breakfast, lunch and dinner, on request.",
-f1:"Breakfast, lunch and dinner without leaving the lodge",f2:"Pick the meals you want and they are added to your booking. Tell us about vegetarian diets or allergies.",f3:"Bed and all three meals:",f4:"per person, per day.",
-m1:"Breakfast",m1p:"For an early start to the volcano or the salt flat.",m2:"Lunch",m2p:"Back from the viewpoint, before you travel on.",m3:"Dinner",m3p:"Something hot before you go out to see the stars.",
-e1:"Climb Tunupa at your own pace",e2:"The trail starts in the village. Stay on the shore watching flamingos, or walk all the way to the crater rim.",
-b1:"Build your stay",b2:"Set your dates and see the total. One tap sends us your request on WhatsApp.",b3:"Your name",b4:"Arrival date",b5:"Nights",b6:"People",b7:"Meals for each night of your stay",b8:"Your total",b9:"Ask on WhatsApp",b10:"This is not a booking yet: it is final once we confirm your beds on WhatsApp.",
-l1:"Across the salt flat",l2:"Get to Uyuni first",l2p:"Rest there for a night if you come from low altitude. You will feel the height.",l3:"Cross by 4x4",l3p:"It is about 120 km over the salt flat, on a tour or by private transport.",l4:"Find the square in Coquesa",l4p:"The lodge is by the main square, at the foot of the volcano.",l5:"Between December and April water can close the direct crossing. Write to us before you leave and we will tell you how the road is.",l6:"Open in Google Maps",l7:"See tours from Uyuni",
-q0:"Before you come",q1:"What should I wear?",q1p:"A thick coat, hat and gloves for the night; sunglasses, sun hat and sunscreen for the day. In the rainy season, rubber boots.",q2:"Will the altitude affect me?",q2p:"The salt flat is at about 3,650 metres. On your first day walk slowly, drink water and avoid alcohol. If you have heart or lung problems, or are pregnant, ask your doctor first.",q3:"When can I see the mirror effect?",q3p:"Usually in the rainy season, roughly December to April. It depends on the weather, so nobody can promise it.",q4:"Can I book a single bed?",q4p:"Yes, the price is per bed. Write to us and we will tell you how your room would work on that date.",q5:"Do I need a guide on the volcano?",q5p:"For the viewpoint, just start early with water and warm clothes. For the crater rim, go with a local guide and only once you are used to the altitude.",
-z1:"Stay and watch the salt flat go dark",z2:"Write on WhatsApp",z3:"Posada Rossy, our guesthouse in Uyuni"},
-pt:{n1:"Dormir",n2:"Comer",n3:"Explorar",n4:"Como chegar",n5:"Reservar",
-h1:"Um hotel com paredes de sal ao pé do vulcão Tunupa, na margem norte do Salar de Uyuni. Não venha só de passagem: durma ao lado dele.",h2:"Recebemos hóspedes a partir de 1º de janeiro de 2027.",h3:"Calcular minha estadia",h4:"Ver os quartos",
-i1:"O passeio de um dia volta a Uyuni à tarde. Você fica.",i2:"Quem dorme em Coquesa fica com o silêncio, as estrelas e a primeira luz sobre o vulcão. Depois há cama quentinha, água quente e mesa posta, ao lado da praça do povoado.",
-c1:"quartos com três camas",c2:"hóspedes no máximo",c3:"banheiros compartilhados com água quente",c4:"por cama e por noite",
-d0:"Um dia ao lado do salar",g1:"Paredes de sal, tecidos de lã",g2:"As paredes são feitas com blocos do próprio salar. As mesas e as bases das camas também são de bloco, e os tecidos andinos dão a cor.",g3:"Fotos com retoque digital.",k1:"A recepção",k2:"A mesa comprida da sala",k3:"O corredor para os banheiros",k4:"A praça, a um passo",k5:"Lhamas na rua do povoado",
-d1:"O vulcão se acende primeiro",d1p:"A luz toca o topo do Tunupa e desce devagar até o sal. Saia agasalhado: é a hora mais fria e a mais bonita.",d2:"Branco até onde a vista alcança",d2p:"Na época seca o sal se parte em hexágonos. Traga óculos escuros e protetor, porque o reflexo é forte.",d3:"O chão muda de cor",d3p:"Do branco ao rosa e do rosa ao violeta. Se choveu, a água repete tudo.",d4:"Estrelas de ponta a ponta",d4p:"Longe das luzes da cidade e a mais de 3.600 metros, em noite limpa e sem lua a Via Láctea é vista a olho nu.",
-r1:"Amanhecer",r2:"Meio-dia",r3:"Pôr do sol",r4:"Noite",
-s1:"Pague só pelas camas que usar",s2:"Cada quarto tem três camas. Venha só, em casal ou encha-o com a família. Toque nas camas da foto e veja o preço.",s3:"Por noite. Quarto inteiro, três camas:",s4:"Reservar estas camas",
-v1:"Água quente",v1p:"Para tirar o sal no fim do dia.",v2:"Aquecimento",v2p:"As noites do altiplano são frias o ano todo.",v3:"WiFi de alta velocidade",v3p:"Para enviar suas fotos na mesma noite.",v4:"Energia elétrica",v4p:"Carregue câmera, celular e baterias.",v5:"Três banheiros compartilhados",v5p:"Não há banheiro privativo no quarto.",v6:"Refeições no hotel",v6p:"Café da manhã, almoço e jantar, se você pedir.",
-f1:"Café, almoço e jantar sem sair do hotel",f2:"Escolha as refeições e elas entram na sua reserva. Avise se alguém é vegetariano ou tem alergias.",f3:"Cama e as três refeições:",f4:"por pessoa e por dia.",
-m1:"Café da manhã",m1p:"Para sair cedo rumo ao vulcão ou ao salar.",m2:"Almoço",m2p:"Na volta do mirante, antes de seguir viagem.",m3:"Jantar",m3p:"Algo quente antes de sair para ver as estrelas.",
-e1:"Suba o Tunupa no seu ritmo",e2:"A trilha começa no povoado. Você pode ficar na margem vendo flamingos ou caminhar até a borda da cratera.",
-b1:"Monte sua estadia",b2:"Coloque as datas e veja o total. Com um toque, sua consulta chega pelo WhatsApp.",b3:"Seu nome",b4:"Dia de chegada",b5:"Noites",b6:"Pessoas",b7:"Refeições para cada noite da estadia",b8:"Sua conta",b9:"Consultar pelo WhatsApp",b10:"Ainda não é uma reserva: ela vale quando confirmamos as camas pelo WhatsApp.",
-l1:"Do outro lado do salar",l2:"Chegue primeiro a Uyuni",l2p:"Descanse uma noite lá se vier de regiões baixas. A altitude pesa.",l3:"Atravesse em 4x4",l3p:"São uns 120 km pelo salar, com tour ou transporte privado.",l4:"Procure a praça de Coquesa",l4p:"O hotel fica ao lado da praça principal, ao pé do vulcão.",l5:"Entre dezembro e abril a água pode fechar a travessia direta. Escreva antes de sair e contamos como está o caminho.",l6:"Abrir no Google Maps",l7:"Ver tours saindo de Uyuni",
-q0:"Antes de vir",q1:"Que roupa eu levo?",q1p:"Casaco grosso, gorro e luvas para a noite; óculos escuros, chapéu e protetor solar para o dia. Na época de chuvas, botas de borracha.",q2:"A altitude vai me afetar?",q2p:"O salar fica a uns 3.650 metros. No primeiro dia ande devagar, beba água e evite álcool. Se você tem problemas de coração ou pulmão, ou está grávida, fale antes com seu médico.",q3:"Quando se vê o efeito espelho?",q3p:"Em geral na época de chuvas, mais ou menos de dezembro a abril. Depende do clima, então ninguém pode prometer.",q4:"Posso reservar só uma cama?",q4p:"Sim, o preço é por cama. Escreva e dizemos como ficaria seu quarto nessa data.",q5:"Preciso de guia para subir o vulcão?",q5p:"Para o mirante basta sair cedo, com água e agasalho. Para a borda da cratera, vá com guia local e já acostumado à altitude.",
-z1:"Fique para ver o salar escurecer",z2:"Escrever no WhatsApp",z3:"Posada Rossy, nossa hospedagem em Uyuni"}};
-$$("[data-t]").forEach(e=>T.es[e.dataset.t]??=e.textContent);
-
-const U={es:{cama:["cama","camas"],noche:["noche","noches"],pers:["persona","personas"],hab:["habitación","habitaciones"],mas:"Agregar",ya:"En tu reserva",us:"unos",fmt:"es-BO",hola:"Hola, quiero consultar una estadía en",yo:"Nombre",lleg:"Llegada",sin:"por definir",com:"Comidas",no:"ninguna",tot:"Total calculado"},
-en:{cama:["bed","beds"],noche:["night","nights"],pers:["person","people"],hab:["room","rooms"],mas:"Add",ya:"In your booking",us:"about",fmt:"en-GB",hola:"Hello, I'd like to ask about a stay at",yo:"Name",lleg:"Arrival",sin:"to be decided",com:"Meals",no:"none",tot:"Estimated total"},
-pt:{cama:["cama","camas"],noche:["noite","noites"],pers:["pessoa","pessoas"],hab:["quarto","quartos"],mas:"Adicionar",ya:"Na sua reserva",us:"uns",fmt:"pt-BR",hola:"Olá, quero consultar uma estadia no",yo:"Nome",lleg:"Chegada",sin:"a definir",com:"Refeições",no:"nenhuma",tot:"Total calculado"}};
-
-const P=[{x:430,y:654,m:"3.650 m",es:["Orilla del salar","Bandadas de flamencos y el bofedal de Coquesa, un humedal verde junto a la sal."],en:["Salt flat shore","Flocks of flamingos and the Coquesa wetland, a strip of green beside the salt."],pt:["Margem do salar","Bandos de flamingos e o bofedal de Coquesa, uma área úmida e verde ao lado do sal."]},
-{x:520,y:540,m:"",es:["Coquesa y el hotel","La plaza, las casas de piedra y barro, y la oficina de visitantes, donde se paga la entrada al sendero."],en:["Coquesa and the lodge","The square, the stone houses and the visitors' office, where you pay to enter the trail."],pt:["Coquesa e o hotel","A praça, as casas de pedra e o escritório de visitantes, onde se paga a entrada da trilha."]},
-{x:690,y:440,m:"30 Bs",es:["Cueva de las momias","Momias de unos 500 años, con ropa y cerámica. La entrada cuesta alrededor de 30 Bs en la oficina del pueblo. Entra con respeto: es un cementerio."],en:["Mummy cave","Mummies about 500 years old, with clothing and pottery. Entry is around 30 Bs at the village office. Be respectful: it is a burial site."],pt:["Caverna das múmias","Múmias de uns 500 anos, com roupas e cerâmica. A entrada custa cerca de 30 Bs no escritório do povoado. Entre com respeito: é um cemitério."]},
-{x:520,y:372,m:"2 h",es:["Primer mirador","Unas dos horas a pie desde el pueblo. Desde arriba se entiende el tamaño del salar."],en:["First viewpoint","About two hours on foot from the village. From up here you grasp the size of the salt flat."],pt:["Primeiro mirante","Umas duas horas a pé desde o povoado. Lá de cima dá para entender o tamanho do salar."]},
-{x:690,y:262,m:"4.800 m",es:["Borde del cráter","Rojos, amarillos y blancos dentro del volcán. Es una caminata exigente de día completo: ve con guía local y ya aclimatado."],en:["Crater rim","Reds, yellows and whites inside the volcano. A demanding full-day hike: go with a local guide and well acclimatised."],pt:["Borda da cratera","Vermelhos, amarelos e brancos dentro do vulcão. É uma caminhada exigente de dia inteiro: vá com guia local e já aclimatado."]},
-{x:590,y:150,m:"+5.300 m",es:["Cumbre","Solo para montañistas con equipo y experiencia. Los demás la miramos con una taza caliente."],en:["Summit","Only for climbers with gear and experience. The rest of us enjoy it over a hot drink."],pt:["Cume","Só para montanhistas com equipamento e experiência. Nós a admiramos com uma bebida quente."]}];
-
-let L=lee("coquesa-idioma").l||"es",parada=2;
-const n=(k,q)=>q+" "+U[L][k][q===1?0:1],bs=v=>v.toLocaleString(L==="en"?"en-US":"de-DE")+" Bs";
-const link=t=>"https://wa.me/"+String(H.wa).replace(/\D/g,"")+"?text="+encodeURIComponent(t);
-
-/* Camas de la foto */
-let sel=[true,E.pers>1,E.pers>2];
-$$(".cama").forEach((g,i)=>g.onclick=()=>{sel[i]=!sel[i];if(!sel.some(Boolean))sel[i]=true;E.pers=sel.filter(Boolean).length;pinta()});
-const tira=$("#tira"),mueve=d=>tira.scrollBy({left:d*(tira.firstElementChild.offsetWidth+20),behavior:calma?"auto":"smooth"});
-$$("[data-v]").forEach(b=>b.onclick=()=>mueve(+b.dataset.v));tira.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mueve(d)}};
-
-/* Volcán */
-$("#pts").innerHTML=P.map((p,i)=>`<g class="pt" data-i="${i}" transform="translate(${p.x} ${p.y})"><circle r="34" fill="transparent"/><circle class="o" r="23"/><circle class="p" r="10"/></g>`).join("");
-const irA=i=>{parada=i;$$(".pt").forEach((e,j)=>e.classList.toggle("on",j===i));$$(".par").forEach((e,j)=>{e.classList.toggle("on",j===i);e.firstElementChild.setAttribute("aria-expanded",j===i)})};
-$$(".pt").forEach((e,i)=>e.onclick=()=>irA(i));
-
-function idioma(l){L=T[l]?l:"es";document.documentElement.lang=L;$$("[data-t]").forEach(e=>e.textContent=T[L][e.dataset.t]??T.es[e.dataset.t]);
-  $$("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
-  $("#paradas").innerHTML=P.map(p=>`<div class="par" style="display:block"><button aria-expanded="false">${p[L][0]}<span>${L==="en"?p.m.replace(".",","):p.m}</span></button><div><p>${p[L][1]}</p></div></div>`).join("");
-  $$(".par button").forEach((b,i)=>b.onclick=()=>irA(i));irA(parada);guarda("coquesa-idioma",{l:L});pinta()}
-
-function pinta(){
-  const u=U[L],camas=sel.filter(Boolean).length,habs=Math.ceil(E.pers/CAMAS);
-  $$("[data-n]").forEach(e=>e.textContent=H.nombre);
-  const pr={cama:H.cama,des:H.des,alm:H.alm,cen:H.cen,pieza:H.cama*CAMAS,todo:H.cama+H.des+H.alm+H.cen};
-  $$("[data-p]").forEach(e=>e.textContent=pr[e.dataset.p]);
-  $$(".cama").forEach((g,i)=>{g.setAttribute("aria-pressed",sel[i]);g.setAttribute("aria-label",u.cama[0]+" "+(i+1))});
-  $("#ctitulo").textContent=n("cama",camas)+", "+bs(camas*H.cama);
-  $$(".plato").forEach(b=>{b.setAttribute("aria-pressed",E[b.dataset.m]);b.querySelector("i").textContent=E[b.dataset.m]?u.ya:u.mas});
-  $$("[data-c]").forEach(c=>c.checked=E[c.dataset.c]);
-  $("#o-noches").textContent=E.noches;$("#o-pers").textContent=E.pers;
-  const q=E.noches*E.pers,ln=[[`${n("cama",E.pers)} × ${n("noche",E.noches)}`,q*H.cama],...["des","alm","cen"].map((k,i)=>E[k]&&[`${T[L]["m"+(i+1)]} × ${q}`,q*H[k]]).filter(Boolean)];
-  const tot=ln.reduce((a,b)=>a+b[1],0);
-  $("#lineas").innerHTML=ln.map(l=>`<div><dt>${l[0]}</dt><dd>${bs(l[1])}</dd></div>`).join("");
-  $("#total").textContent=bs(tot);$("#usd").textContent=`${u.us} US$ ${Math.round(tot/DOLAR).toLocaleString(L==="en"?"en-US":"de-DE")} · ${n("hab",habs)}`;
-  const f=E.fecha?new Date(E.fecha+"T12:00").toLocaleDateString(u.fmt,{weekday:"long",day:"numeric",month:"long",year:"numeric"}):u.sin;
-  const com=["des","alm","cen"].map((k,i)=>E[k]&&T[L]["m"+(i+1)]).filter(Boolean).join(", ")||u.no;
-  $("#enviar").href=link(`${u.hola} ${H.nombre}.\n${E.nombre?u.yo+": "+E.nombre+"\n":""}${u.lleg}: ${f}\n${n("noche",E.noches)}, ${n("pers",E.pers)} (${n("hab",habs)})\n${u.com}: ${com}\n${u.tot}: ${bs(tot)}`);
-  $$(".wa-l").forEach(a=>a.href=link(`${u.hola} ${H.nombre}.`));
-  const w=String(H.wa).replace(/\D/g,"");$("#tel").textContent="+"+w.replace(/^591/,"591 ");
-  document.documentElement.style.setProperty("--acento",H.color);document.documentElement.style.setProperty("--titulo",`"${H.letra}",Georgia,serif`);
-  guarda("coquesa-reserva",E)}
-
-/* Reserva */
-$$("[data-s]").forEach(b=>b.onclick=()=>{const k=b.dataset.s,mx=k==="pers"?HABS*CAMAS:30;E[k]=Math.min(mx,Math.max(1,E[k]+ +b.dataset.d));if(k==="pers")sel=[0,1,2].map(i=>i<E.pers);pinta()});
-$$("[data-c]").forEach(c=>c.onchange=()=>{E[c.dataset.c]=c.checked;pinta()});
-$$(".plato").forEach(b=>b.onclick=()=>{E[b.dataset.m]=!E[b.dataset.m];pinta()});
-const hoy=new Date(),iso=new Date(hoy-hoy.getTimezoneOffset()*6e4).toISOString().slice(0,10),min=iso>APERTURA?iso:APERTURA;
-if(E.fecha<min)E.fecha="";
-$("#f-fecha").min=min;$("#f-fecha").value=E.fecha;$("#f-nombre").value=E.nombre;
-$("#f-fecha").onchange=e=>{E.fecha=e.target.value&&e.target.value<min?min:e.target.value;e.target.value=E.fecha;pinta()};
-$("#f-nombre").oninput=e=>{E.nombre=e.target.value.slice(0,60);pinta()};
-$("#form").onsubmit=e=>e.preventDefault();
-$$("[data-l]").forEach(b=>b.onclick=()=>idioma(b.dataset.l));
-
-/* Un día */
-const hora=$("#hora"),fotos=$$("#dia>img"),mom=[...$("#mom").children],hb=[...$("#horas").children];let auto=0;
-const dia=()=>{const v=hora.value/100,k=Math.round(v);fotos.forEach((f,i)=>f.style.opacity=i===0?1:Math.min(1,Math.max(0,v-i+1)));mom.forEach((m,i)=>m.classList.toggle("on",i===k));hb.forEach((m,i)=>m.classList.toggle("on",i===k));hora.setAttribute("aria-valuetext",hb[k].textContent)};
-const va=(d,ms,fin)=>{cancelAnimationFrame(auto);const a=+hora.value,t0=performance.now();const paso=t=>{const p=Math.min(1,(t-t0)/ms);hora.value=a+(d-a)*p;dia();if(p<1)auto=requestAnimationFrame(paso);else fin?.()};calma?(hora.value=d,dia()):auto=requestAnimationFrame(paso)};
-hora.oninput=()=>{cancelAnimationFrame(auto);dia()};hora.onpointerdown=()=>cancelAnimationFrame(auto);hb.forEach((b,i)=>b.onclick=()=>va(i*100,900));
-const od=new IntersectionObserver(e=>{if(e[0].isIntersecting){od.disconnect();if(!calma&&+hora.value===0)va(300,16000)}},{threshold:.55});od.observe($("#dia"));
-
-/* Movimiento al bajar */
-const os=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");os.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});$$(".sube").forEach(e=>os.observe(e));
-const nav=()=>$("#nav").classList.toggle("s",scrollY>60);addEventListener("scroll",nav,{passive:true});nav();
-
-/* Agua de la portada: ondas en el reflejo, que siguen al dedo o al ratón */
-const HOR={portada:.605,amanecer:.505,camino:.999};let agua=null;
-async function portada(){
-  const src=`img/${H.foto}.webp`;$("#foto").src=src;const cv=$("#agua");cv.classList.remove("on");if(calma)return;
-  try{
-    const bmp=await createImageBitmap(await (await fetch(src)).blob());
-    if(!agua){const gl=cv.getContext("webgl",{alpha:false,antialias:false});if(!gl)return;
-      const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
-      const pr=gl.createProgram();
-      gl.attachShader(pr,sh(gl.VERTEX_SHADER,"attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}"));
-      gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform sampler2D im;uniform vec2 r,s;uniform float t,h;uniform vec3 g[8];
-void main(){vec2 k=r.x/r.y>s.x/s.y?vec2(1.,(s.x/s.y)/(r.x/r.y)):vec2((r.x/r.y)/(s.x/s.y),1.);vec2 u=(v-.5)*k+.5;float d=clamp((u.y-h)/(1.-h),0.,1.),br=0.;vec2 o=vec2(0.);
-if(d>0.){float w=smoothstep(.06,.5,d);float f=mix(260.,60.,d);o.y+=w*.0032*sin(u.y*f-t*1.3+3.*sin(u.x*9.+t*.35));o.x+=w*.0022*sin(u.y*f*.7+t*1.1+u.x*14.);
-for(int i=0;i<8;i++){float a=t-g[i].z;if(a>0.&&a<4.){vec2 q=(v-g[i].xy)*vec2(r.x/r.y,2.6);float l=length(q);float c=a*.26;float e=exp(-pow((l-c)*13.,2.))*exp(-a*.9)*smoothstep(0.,.25,a);float z=sin((l-c)*70.)*e;o+=normalize(q+1e-4)*z*.016;br+=z*.10;}}}
-vec3 c=texture2D(im,clamp(u+o,0.,1.)).rgb;gl_FragColor=vec4(c+br,1.);}`));
-      gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw 0;gl.useProgram(pr);
-      gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,"a");const at=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(at);gl.vertexAttribPointer(at,2,gl.FLOAT,false,0,0);
-      gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]].forEach(x=>gl.texParameteri(gl.TEXTURE_2D,...x));
-      const un=x=>gl.getUniformLocation(pr,x),U_={r:un("r"),s:un("s"),t:un("t"),h:un("h"),g:un("g")},gotas=new Float32Array(24).fill(-99);let gi=0,ult=0,ve=true,raf=0;const t0=performance.now(),seg=()=>(performance.now()-t0)/1000;
-      const tam=()=>{const e=Math.min(devicePixelRatio||1,1.5);cv.width=cv.clientWidth*e;cv.height=cv.clientHeight*e;gl.viewport(0,0,cv.width,cv.height)};const ro=new ResizeObserver(tam);ro.observe(cv);
-      const gota=(x,y)=>{gotas.set([x,y,seg()],gi*3);gi=(gi+1)%8};
-      $("#hero").addEventListener("pointermove",e=>{if(performance.now()-ult<170)return;ult=performance.now();const b=cv.getBoundingClientRect();gota((e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height)});
-      $("#hero").addEventListener("pointerdown",e=>{const b=cv.getBoundingClientRect();gota((e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height)});
-      const cuadro=()=>{raf=0;if(!ve)return;if(performance.now()-ult>2600){ult=performance.now();gota(.15+Math.random()*.7,.72+Math.random()*.22)}
-        gl.uniform2f(U_.r,cv.width,cv.height);gl.uniform2f(U_.s,agua.w,agua.h);gl.uniform1f(U_.t,seg());gl.uniform1f(U_.h,agua.hor);gl.uniform3fv(U_.g,gotas);gl.drawArrays(gl.TRIANGLES,0,3);raf=requestAnimationFrame(cuadro)};
-      const ov=new IntersectionObserver(e=>{ve=e[0].isIntersecting;if(ve&&!raf&&agua)raf=requestAnimationFrame(cuadro)});
-      agua={gl,arranca:()=>{tam();ov.observe(cv);if(!raf)raf=requestAnimationFrame(cuadro)}}}
-    Object.assign(agua,{w:bmp.width,h:bmp.height,hor:HOR[H.foto]??.55});
-    agua.gl.texImage2D(agua.gl.TEXTURE_2D,0,agua.gl.RGB,agua.gl.RGB,agua.gl.UNSIGNED_BYTE,bmp);agua.arranca();cv.classList.add("on");
-  }catch(e){console.warn("Portada sin ondas",e)}
-}
-
-/* Panel para personalizar */
-if(vista){
-  const OP={color:["#b81f45","#0f6f78","#a8481c","#24408e"],letra:["Marcellus","Gloock","Jost"],foto:["portada","amanecer","camino"]};
-  const ap=$("#abrir"),pa=$("#panel");ap.hidden=false;
-  const carga=()=>{if(H.letra!=="Marcellus"||!pa.hidden){if(!$("#mas"))document.head.insertAdjacentHTML("beforeend",'<link id="mas" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Jost:wght@400&display=swap">')}};
-  const marca=()=>{for(const k in OP)$(`[data-o=${k}]`).querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",OP[k][i]===H[k]));["nombre","wa","cama","des","alm","cen"].forEach(k=>$("#p-"+k).value=H[k])};
-  for(const k in OP){const c=$(`[data-o=${k}]`);c.innerHTML=OP[k].map(v=>k==="color"?`<button style="background:${v}" aria-label="${v}"></button>`:k==="letra"?`<button style="font-family:'${v}'" aria-label="${v}">Aa</button>`:`<button style="background-image:url(img/${v}.webp)" aria-label="${v}"></button>`).join("");
-    c.querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{H[k]=OP[k][i];guarda("coquesa-diseno",H);marca();pinta();if(k==="foto")portada()})}
-  ["nombre","wa","cama","des","alm","cen"].forEach(k=>$("#p-"+k).oninput=e=>{const v=e.target.value;H[k]=k==="nombre"?v||BASE.nombre:k==="wa"?v:Math.max(0,+v||0);guarda("coquesa-diseno",H);pinta()});
-  ap.onclick=()=>{pa.hidden=false;ap.hidden=true;carga();marca();$("#p-nombre").focus()};
-  $("#p-cerrar").onclick=()=>{pa.hidden=true;ap.hidden=false;ap.focus()};
-  $("#p-reset").onclick=()=>{Object.assign(H,BASE);guarda("coquesa-diseno",{});marca();pinta();portada()};
-  $("#p-copiar").onclick=async e=>{const b=e.currentTarget,t=`Cambios para la página:\nNombre: ${H.nombre}\nWhatsApp: ${H.wa}\nCama ${H.cama} Bs, desayuno ${H.des} Bs, almuerzo ${H.alm} Bs, cena ${H.cen} Bs\nColor: ${H.color}\nLetra: ${H.letra}\nPortada: ${H.foto}`;let ok=true;try{await navigator.clipboard.writeText(t)}catch{ok=false}b.textContent=ok?"Copiado":"No se pudo";setTimeout(()=>b.textContent="Copiar cambios",1800)};
-  carga();
-}
-idioma(L);dia();portada();
-}
-</script>
+<dialog id="luz"><button class="x" id="lx" aria-label="Cerrar">×</button><div class="lt" id="lt"></div><p id="lp"></p><div class="ln"><button id="la" aria-label="Anterior">←</button><button id="ls" aria-label="Siguiente">→</button></div></dialog>
+<script src="datos.js"></script><script src="textos.js"></script><script src="app.js"></script>
 </body>
 </html>
